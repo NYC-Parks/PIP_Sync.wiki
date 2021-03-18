@@ -1,6 +1,8 @@
 # Reference Tables
 
-**tbl_ref_allsites** - This table stores a subset of data from ParksGIS associated with sites that might qualify for the Park Inspection Program (PIP). This table is not managed by OMP, rather it functions as a source of record to be used elsewhere in their database.
+**tbl_ref_allsites** - This table stores a subset of data from ParksGIS associated with unique sites that might qualify for the Park Inspection Program (PIP). This table is not managed by OMP, rather it functions as a source of record to be used elsewhere in their database.
+
+**tbl_ref_allsites_nosync** - This table stores a subset of data from ParksGIS associated with duplicative sites that were excluded from tbl_ref_allsites. This table is not managed by OMP, rather it functions as a source of record to be used elsewhere in their database.
 
 # Data Tables
 
