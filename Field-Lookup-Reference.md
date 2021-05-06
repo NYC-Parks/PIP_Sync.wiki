@@ -95,3 +95,22 @@ These are the GIS feature classes (or tables with geographic information) and th
 |sourcefc||||'GolfCourse' as sourcefc||
 |GISOBJID|gisobjid|golfcourse_evw|||
 |Shape|shape|golfcourse_evw|||
+
+### schoolyard_to_playground_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|gispropnum|schoolyard_to_playground_evw|||
+|Prop ID|gispropnum|schoolyard_to_playground_evw|||
+|Boro|department|schoolyard_to_playground_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|schoolyard_to_playground_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|signname|schoolyard_to_playground_evw|||
+|Site Name|signname|schoolyard_to_playground_evw|||
+|Prop Location|location|schoolyard_to_playground_evw|||
+|Site Location|location|schoolyard_to_playground_evw|||
+|Acres|acres|schoolyard_to_playground_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|schoolyard_to_playground_evw|||
+|TypeCategory|typecategory|schoolyard_to_playground_evw|||
+|FeatureStatus|featurestatus|schoolyard_to_playground_evw|||
+|sourcefc||||'Schoolyard To Playground' as sourcefc||
+|GISOBJID||||null as gisobjid|
+|Shape|shape|schoolyard_to_playground_evw|||
