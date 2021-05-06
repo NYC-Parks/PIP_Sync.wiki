@@ -116,6 +116,8 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Shape|shape|schoolyard_to_playground_evw|||
 
 ### structure_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
 |PropNum|gispropnum|structure_evw|||
 |Prop ID|omppropid|structure_evw|||
 |Boro|department|structure_evw||dbo.fn_getpipboro(department)|
@@ -133,6 +135,8 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Shape|shape|structure_evw|||
 
 ### unmapped_gisallsites_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
 |PropNum|gispropnum|unmapped_gisallsites_evw|||
 |Prop ID|omppropid|unmapped_gisallsites_evw|||
 |Boro|department|unmapped_gisallsites_evw||dbo.fn_getpipboro(department)|
