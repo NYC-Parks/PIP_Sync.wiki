@@ -109,8 +109,42 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Site Location|location|schoolyard_to_playground_evw|||
 |Acres|acres|schoolyard_to_playground_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|schoolyard_to_playground_evw|||
-|TypeCategory|typecategory|schoolyard_to_playground_evw|||
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
 |FeatureStatus|featurestatus|schoolyard_to_playground_evw|||
 |sourcefc||||'Schoolyard To Playground' as sourcefc||
 |GISOBJID||||null as gisobjid|
 |Shape|shape|schoolyard_to_playground_evw|||
+
+### structure_evw:
+|PropNum|gispropnum|structure_evw|||
+|Prop ID|omppropid|structure_evw|||
+|Boro|department|structure_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|structure_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|description|structure_evw|||
+|Site Name|description|structure_evw|||
+|Prop Location|location|structure_evw|||
+|Site Location|location|structure_evw|||
+|Acres||||null as acres|
+|Jurisdiction|jurisdiction|structure_evw|||
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
+|FeatureStatus|featurestatus|structure_evw|||
+|sourcefc||||'Structure' as sourcefc||
+|GISOBJID|gisobjid|structure_evw|||
+|Shape|shape|structure_evw|||
+
+### unmapped_gisallsites_evw:
+|PropNum|gispropnum|unmapped_gisallsites_evw|||
+|Prop ID|omppropid|unmapped_gisallsites_evw|||
+|Boro|department|unmapped_gisallsites_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|unmapped_gisallsites_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|signname|property_evw|unmapped_gisallsites_evw as l left join property_evw as r on l.gispropnum = r.gispropnum and l.omppropid != l.gispropnum|isnull([prop name], signname)|
+|Site Name|name|unmapped_gisallsites_evw|||
+|Prop Location|location|property_evw|unmapped_gisallsites_evw as l left join property_evw as r on l.gispropnum = r.gispropnum and l.omppropid != l.gispropnum|isnull([prop location], location)|
+|Site Location|location|unmapped_gisallsites_evw|||
+|Acres|acres|unmapped_gisallsites_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|unmapped_gisallsites_evw|||
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
+|FeatureStatus||||null as featurestatus|
+|sourcefc||||'Unmapped' as sourcefc||
+|GISOBJID||||null as gisobjid|
+|Shape||||null as shape|
