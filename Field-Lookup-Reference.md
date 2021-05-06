@@ -21,7 +21,6 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Shape|shape|property_evw|||
 
 ### playground_evw:
-
 |Destination Column|Source Column|Source Table|Join|Method|
 |------------------|-------------|------------|----|------|
 |PropNum|parentid|playground_evw|||
@@ -34,13 +33,32 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Site Location|location|playground_evw|||
 |Acres|acres|playground_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|playground_evw|||
-|TypeCategory||||null as typecategory|
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
 |FeatureStatus|featurestatus|playground_evw|||
 |sourcefc||||'Playground' as sourcefc||
 |GISOBJID|gisobjid|playground_evw|||
 |Shape|shape|playground_evw|||
 
-## zone_evw:
+### greenstreet_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|omppropid|greenstreet_evw|||
+|Prop ID|omppropid|greenstreet_evw|||
+|Boro|department|greenstreet_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|greenstreet_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|sitename|greenstreet_evw|||
+|Site Name|sitename|greenstreet_evw|||
+|Prop Location|location|greenstreet_evw|||
+|Site Location|location|greenstreet_evw|||
+|Acres|acres|greenstreet_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|greenstreet_evw|||
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
+|FeatureStatus|featurestatus|greenstreet_evw|||
+|sourcefc||||'Playground' as sourcefc||
+|GISOBJID|gisobjid|greenstreet_evw|||
+|Shape|shape|greenstreet_evw|||
+
+### zone_evw:
 |Destination Column|Source Column|Source Table|Join|Method|
 |------------------|-------------|------------|----|------|
 |PropNum|parentid|zone_evw|||
@@ -53,7 +71,7 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Site Location|location|zone_evw|||
 |Acres|acres|zone_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|zone_evw|||
-|TypeCategory||||null as typecategory|
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
 |FeatureStatus|featurestatus|zone_evw|||
 |sourcefc||||'Playground' as sourcefc||
 |GISOBJID|gisobjid|zone_evw|||
