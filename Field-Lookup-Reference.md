@@ -76,3 +76,22 @@ These are the GIS feature classes (or tables with geographic information) and th
 |sourcefc||||'Playground' as sourcefc||
 |GISOBJID|gisobjid|zone_evw|||
 |Shape|shape|zone_evw|||
+
+### golfcourse_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|gispropnum|golfcourse_evw|||
+|Prop ID|omppropid|golfcourse_evw|||
+|Boro|department|golfcourse_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|golfcourse_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|signname|property_evw|golfcourse_evw as l left join property_evw as r on l.gispropnum = r.propnum|isnull([prop name], signname)|
+|Site Name|name|golfcourse_evw|||
+|Prop Location|location|property_evw|golfcourse_evw as l left join property_evw as r on l.gispropnum = r.propnum|isnull([prop location], location)|
+|Site Location|location|golfcourse_evw|||
+|Acres|acres|golfcourse_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|golfcourse_evw|||
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
+|FeatureStatus|featurestatus|golfcourse_evw|||
+|sourcefc||||'GolfCourse' as sourcefc||
+|GISOBJID|gisobjid|golfcourse_evw|||
+|Shape|shape|golfcourse_evw|||
