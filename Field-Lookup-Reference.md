@@ -1,20 +1,41 @@
 These are the GIS feature classes (or tables with geographic information) and the corresponding columns that feed the vw_pip_sync view.
+
 ### property_evw:
 
-|View Column|Source Column|Source Table|Method|
-|-----------|-------------|------------|------|
-|PropNum|gispropnum|property_evw||
-|Prop ID|gispropnum|property_evw||
-|Boro|department|property_evw|dbo.fn_getpipboro(department)|
-|AMPSDistrict|department|property_evw|dbo.fn_getpipboro(department)|
-|Prop Name|signname|property_evw||
-|Site Name|signname|property_evw||
-|Prop Location|location|property_evw||
-|Site Location|location|property_evw||
-|Acres|acres|property_evw|round(acres, 3)|
-|Jurisdiction|jurisdiction|property_evw||
-|TypeCategory|typecategory|property_evw||
-|FeatureStatus|featurestatus|property_evw||
-|sourcefc|N/A|N/A|'Property' as sourcefc|
-|GISOBJID|gisobjid|property_evw||
-|Shape|shape|property_evw||
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|gispropnum|property_evw|||
+|Prop ID|gispropnum|property_evw|||
+|Boro|department|property_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|property_evw||dbo.fn_getpipboro(department)|
+|Prop Name|signname|property_evw|||
+|Site Name|signname|property_evw|||
+|Prop Location|location|property_evw|||
+|Site Location|location|property_evw|||
+|Acres|acres|property_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|property_evw|||
+|TypeCategory|typecategory|property_evw|||
+|FeatureStatus|featurestatus|property_evw|||
+|sourcefc|N/A|N/A|'Property' as sourcefc||
+|GISOBJID|gisobjid|property_evw|||
+|Shape|shape|property_evw|||
+
+### playground_evw:
+
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|parentid|playground_evw|||
+|Prop ID|omppropid|playground_evw|||
+|Boro|department|playground_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|playground_evw||dbo.fn_getpipboro(department)|
+|Prop Name|signname|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop name], signname)|
+|Site Name|signname|playground_evw|||
+|Prop Location|location|property_evw|||
+|Site Location|location|playground_evw|||
+|Acres|acres|playground_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|playground_evw|||
+|TypeCategory|typecategory|playground_evw|||
+|FeatureStatus|featurestatus|playground_evw|||
+|sourcefc|N/A|N/A|'Playground' as sourcefc||
+|GISOBJID|gisobjid|playground_evw|||
+|Shape|shape|playground_evw|||
