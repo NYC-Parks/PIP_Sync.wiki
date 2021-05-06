@@ -7,7 +7,7 @@ These are the GIS feature classes (or tables with geographic information) and th
 |PropNum|gispropnum|property_evw|||
 |Prop ID|gispropnum|property_evw|||
 |Boro|department|property_evw||dbo.fn_getpipboro(department)|
-|AMPSDistrict|department|property_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|property_evw||dbo.fn_getpipdistrict(department)|
 |Prop Name|signname|property_evw|||
 |Site Name|signname|property_evw|||
 |Prop Location|location|property_evw|||
@@ -27,7 +27,7 @@ These are the GIS feature classes (or tables with geographic information) and th
 |PropNum|parentid|playground_evw|||
 |Prop ID|omppropid|playground_evw|||
 |Boro|department|playground_evw||dbo.fn_getpipboro(department)|
-|AMPSDistrict|department|playground_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|playground_evw||dbo.fn_getpipdistrict(department)|
 |Prop Name|signname|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop name], signname)|
 |Site Name|signname|playground_evw|||
 |Prop Location|location|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop location], location)|
@@ -39,3 +39,22 @@ These are the GIS feature classes (or tables with geographic information) and th
 |sourcefc||||'Playground' as sourcefc||
 |GISOBJID|gisobjid|playground_evw|||
 |Shape|shape|playground_evw|||
+
+## zone_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|parentid|zone_evw|||
+|Prop ID|omppropid|zone_evw|||
+|Boro|department|zone_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|zone_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|signname|property_evw|zone_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop name], signname)|
+|Site Name|signname|zone_evw|||
+|Prop Location|location|property_evw|zone_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop location], location)|
+|Site Location|location|zone_evw|||
+|Acres|acres|zone_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|zone_evw|||
+|TypeCategory||||null as typecategory|
+|FeatureStatus|featurestatus|zone_evw|||
+|sourcefc||||'Playground' as sourcefc||
+|GISOBJID|gisobjid|zone_evw|||
+|Shape|shape|zone_evw|||
