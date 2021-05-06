@@ -1,4 +1,4 @@
-These are the GIS feature classes (or tables with geographic information) and the corresponding columns that feed the vw_pip_sync view.
+Below is a translation of the GIS feature classes (or tables with geographic information) and the corresponding columns that are utilized to create the vw_pip_sync view. The source to destination column mapping is extremely important for purposes of transparency as well as to understand the propagation of changes between the GIS and PIP systems.
 
 ### property_evw:
 
