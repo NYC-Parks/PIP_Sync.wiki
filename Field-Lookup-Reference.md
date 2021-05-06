@@ -16,7 +16,7 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Jurisdiction|jurisdiction|property_evw|||
 |TypeCategory|typecategory|property_evw|||
 |FeatureStatus|featurestatus|property_evw|||
-|sourcefc|N/A|N/A|'Property' as sourcefc||
+|sourcefc||||'Property' as sourcefc||
 |GISOBJID|gisobjid|property_evw|||
 |Shape|shape|property_evw|||
 
@@ -30,12 +30,12 @@ These are the GIS feature classes (or tables with geographic information) and th
 |AMPSDistrict|department|playground_evw||dbo.fn_getpipboro(department)|
 |Prop Name|signname|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop name], signname)|
 |Site Name|signname|playground_evw|||
-|Prop Location|location|property_evw|||
+|Prop Location|location|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop location], location)|
 |Site Location|location|playground_evw|||
 |Acres|acres|playground_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|playground_evw|||
-|TypeCategory|typecategory|playground_evw|||
+|TypeCategory||||null as typecategory|
 |FeatureStatus|featurestatus|playground_evw|||
-|sourcefc|N/A|N/A|'Playground' as sourcefc||
+|sourcefc||||'Playground' as sourcefc||
 |GISOBJID|gisobjid|playground_evw|||
 |Shape|shape|playground_evw|||
