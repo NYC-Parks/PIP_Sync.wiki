@@ -152,3 +152,22 @@ These are the GIS feature classes (or tables with geographic information) and th
 |sourcefc||||'Unmapped' as sourcefc||
 |GISOBJID||||null as gisobjid|
 |Shape||||null as shape|
+
+### restrictivedeclaratioinsite_evw:
+|Destination Column|Source Column|Source Table|Join|Method|
+|------------------|-------------|------------|----|------|
+|PropNum|gispropnum|restrictivedeclarationsite_evw|||
+|Prop ID|gispropnum|restrictivedeclarationsite_evw|||
+|Boro|department|restrictivedeclarationsite_evw||dbo.fn_getpipboro(department)|
+|AMPSDistrict|department|restrictivedeclarationsite_evw||dbo.fn_getpipdistrict(department)|
+|Prop Name|signname|restrictivedeclarationsite_evw|||
+|Site Name|signname|restrictivedeclarationsite_evw|||
+|Prop Location|location|restrictivedeclarationsite_evw|||
+|Site Location|location|restrictivedeclarationsite_evw|||
+|Acres|acres|restrictivedeclarationsite_evw||round(acres, 3)|
+|Jurisdiction|jurisdiction|restrictivedeclarationsite_evw|||
+|TypeCategory||||cast(null as nvarchar(100)) as typecategory|
+|FeatureStatus|featurestatus|restrictivedeclarationsite_evw|||
+|sourcefc||||'RestrictiveDeclarationSite' as sourcefc||
+|GISOBJID||||null as gisobjid|
+|Shape|shape|restrictivedeclarationsite_evw|||
