@@ -27,9 +27,9 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Prop ID|omppropid|playground_evw|||
 |Boro|department|playground_evw||dbo.fn_getpipboro(department)|
 |AMPSDistrict|department|playground_evw||dbo.fn_getpipdistrict(department)|
-|Prop Name|signname|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop name], signname)|
+|Prop Name|signname|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.gispropnum|isnull([prop name], signname)|
 |Site Name|signname|playground_evw|||
-|Prop Location|location|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop location], location)|
+|Prop Location|location|property_evw|playground_evw as l left join property_evw as r on l.parentid = r.gispropnum|isnull([prop location], location)|
 |Site Location|location|playground_evw|||
 |Acres|acres|playground_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|playground_evw|||
@@ -65,9 +65,9 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Prop ID|omppropid|zone_evw|||
 |Boro|department|zone_evw||dbo.fn_getpipboro(department)|
 |AMPSDistrict|department|zone_evw||dbo.fn_getpipdistrict(department)|
-|Prop Name|signname|property_evw|zone_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop name], signname)|
+|Prop Name|signname|property_evw|zone_evw as l left join property_evw as r on l.parentid = r.gispropnum|isnull([prop name], signname)|
 |Site Name|signname|zone_evw|||
-|Prop Location|location|property_evw|zone_evw as l left join property_evw as r on l.parentid = r.propnum|isnull([prop location], location)|
+|Prop Location|location|property_evw|zone_evw as l left join property_evw as r on l.parentid = r.gispropnum|isnull([prop location], location)|
 |Site Location|location|zone_evw|||
 |Acres|acres|zone_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|zone_evw|||
@@ -84,9 +84,9 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Prop ID|omppropid|golfcourse_evw|||
 |Boro|department|golfcourse_evw||dbo.fn_getpipboro(department)|
 |AMPSDistrict|department|golfcourse_evw||dbo.fn_getpipdistrict(department)|
-|Prop Name|signname|property_evw|golfcourse_evw as l left join property_evw as r on l.gispropnum = r.propnum|isnull([prop name], signname)|
+|Prop Name|signname|property_evw|golfcourse_evw as l left join property_evw as r on l.gispropnum = r.gispropnum and l.omppropid != l.gispropnum|isnull([prop name], signname)|
 |Site Name|name|golfcourse_evw|||
-|Prop Location|location|property_evw|golfcourse_evw as l left join property_evw as r on l.gispropnum = r.propnum|isnull([prop location], location)|
+|Prop Location|location|property_evw|golfcourse_evw as l left join property_evw as r on l.gispropnum = r.gispropnum and l.omppropid != l.gispropnum|
 |Site Location|location|golfcourse_evw|||
 |Acres|acres|golfcourse_evw||round(acres, 3)|
 |Jurisdiction|jurisdiction|golfcourse_evw|||
