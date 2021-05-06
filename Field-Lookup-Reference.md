@@ -54,7 +54,7 @@ These are the GIS feature classes (or tables with geographic information) and th
 |Jurisdiction|jurisdiction|greenstreet_evw|||
 |TypeCategory||||cast(null as nvarchar(100)) as typecategory|
 |FeatureStatus|featurestatus|greenstreet_evw|||
-|sourcefc||||'Playground' as sourcefc||
+|sourcefc||||'Greenstreet' as sourcefc||
 |GISOBJID|gisobjid|greenstreet_evw|||
 |Shape|shape|greenstreet_evw|||
 
