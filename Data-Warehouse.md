@@ -16,3 +16,5 @@ The below table lists all views and tables that are similar to the Allsites view
 |vw_pip_compatible_inspected_sites|parksgis|view||
 |tbl_allsites_pip_static|parksgis|table||
 |tbl_allsites_pip_static2|parksgis|table||
+
+## Tables/Views require column removal
