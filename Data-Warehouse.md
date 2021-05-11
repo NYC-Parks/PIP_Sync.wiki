@@ -7,3 +7,7 @@
 |tbl_parksgis_allsites|dwh|table||
 |tbl_pip_allsites|dwh|table|A daily copy of the allsites view from accessnewpip, that is published to open data.|
 |tbl_nonactive_parksgis_allsites|dwh|table||
+|vw_gisallsites|parksgis|view||
+|vw_web_inspected_sites|parksgis|view||
+|vw_sites|parksgis|view||
+|vw_pip_compatible_inspected_sites|view||
