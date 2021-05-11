@@ -11,3 +11,5 @@
 |vw_web_inspected_sites|parksgis|view||
 |vw_sites|parksgis|view||
 |vw_pip_compatible_inspected_sites|parksgis|view||
+|tbl_allsites_pip_static|parksgis|table||
+|tbl_allsites_pip_static2|parksgis|table||
