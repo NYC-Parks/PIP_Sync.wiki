@@ -1,6 +1,9 @@
-|Table Name|Database|Object Type|
-|----------|--------|-----------|
-|tbl_parksgis_allsites|systemdb|table|
-|tbl_dm_allsites|systemdb|table|
-|tbl_pps_allsites|systemdb|table|
-|tbl_amps_ins_allsites_rated_prop_list|systemdb|table|
+|Table Name|Database|Object Type|Description|
+|----------|--------|-----------|-----------|
+|tbl_parksgis_allsites|systemdb|table||
+|tbl_dm_allsites|systemdb|table||
+|tbl_pps_allsites|systemdb|table||
+|tbl_amps_ins_allsites_rated_prop_list|systemdb|table||
+|tbl_parksgis_allsites|dwh|table||
+|tbl_pip_allsites|dwh|table|A daily copy of the allsites view from accessnewpip, that is published to open data.|
+|tbl_nonactive_parksgis_allsites|dwh|table||
