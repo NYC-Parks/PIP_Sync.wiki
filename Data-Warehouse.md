@@ -18,3 +18,24 @@ The below table lists all views and tables that are similar to the Allsites view
 |tbl_allsites_pip_static2|parksgis|table||
 
 ## Tables/Views require column removal
+|Table Name|Database|Object Type|Columns to Remove|
+|----------|--------|-----------|-----------|
+|property_evw|parksgis|view||
+|property|parksgis|table||
+|playground_evw|parksgis|view||
+|playground|parksgis|table||
+|greenstreet_evw|parksgis|view||
+|greenstreet|parksgis|table||
+|zone_evw|parksgis|view||
+|zone|parksgis|table||
+|golfcourse_evw|parksgis|view||
+|golfcourse|parksgis|table||
+|schoolyard_to_playground_evw|parksgis|view||
+|schoolyard_to_playground|parksgis|table||
+|structure_evw|parksgis|view||
+|structure|parksgis|table||
+|unmapped_gisallsites_evw|parksgis|view||
+|unmapped_gisallsites|parksgis|table||
+|restrictivedeclarationsite_evw|parksgis|view||
+|restrictivedeclarationsite|parksgis|table||
+
