@@ -1,3 +1,6 @@
+## Tables/views similar to Allsites
+The below table lists all views and tables that are similar to the Allsites view that is generated in within OMP's database. If needed, these tables should be repointed to utilize the datawarehouse copy of OMP's Allsites.
+
 |Table Name|Database|Object Type|Description|
 |----------|--------|-----------|-----------|
 |tbl_parksgis_allsites|systemdb|table||
