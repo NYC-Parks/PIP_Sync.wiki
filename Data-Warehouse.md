@@ -10,4 +10,4 @@
 |vw_gisallsites|parksgis|view||
 |vw_web_inspected_sites|parksgis|view||
 |vw_sites|parksgis|view||
-|vw_pip_compatible_inspected_sites|view||
+|vw_pip_compatible_inspected_sites|parksgis|view||
