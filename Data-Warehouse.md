@@ -17,7 +17,7 @@ The below table lists all views and tables that are similar to the Allsites view
 |tbl_allsites_pip_static|parksgis|table||
 |tbl_allsites_pip_static2|parksgis|table||
 
-## Tables/Views require column removal
+## Source Tables/Views (for vw_pip_sync) require column removal
 |Table Name|Database|Object Type|Columns to Remove|
 |----------|--------|-----------|-----------|
 |property_evw|parksgis|view||
