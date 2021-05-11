@@ -39,3 +39,36 @@ The below table lists all views and tables that are similar to the Allsites view
 |restrictivedeclarationsite_evw|parksgis|view||
 |restrictivedeclarationsite|parksgis|table||
 
+|Column Name|property_evw|playground_evw|greenstreet_evw|zone_evw|golfcourse_evw|schoolyard_to_playground_evw|structure_evw|unmapped_gisallsites_evw|restrictivedeclarationsite_evw|
+|-----------|------------|--------------|---------------|--------|--------------|----------------------------|-------------|------------------------|----------------------|
+GISDistrict
+PermitDistrict
+GISBoro
+GIS Site Location
+CSCount
+PIP_PROP_ID
+pipCreated
+GISCreated
+Category
+Sub-Category
+Comments
+Rated
+Reason Not Rated
+Sub-Properties Rated
+Sub-Property
+GSGroupProject
+LastInspection
+LastInspectDate
+LastInspectedSeason
+LastInspectedRound
+LastInspectYear
+Sort
+Safety Index
+Map # (Hagstrom)
+Map Grid (Hagstrom)
+Council District
+ZipCode
+PIPZipCode
+COMMUNITYBOARD
+TypeCategory
+ComfortStation
