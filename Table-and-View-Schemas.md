@@ -54,6 +54,8 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | shape                 |                      |                 17 | yes           | geometry      |
 
 ## tbl_ref_allsites_audit
+| column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | propnum               |                      |                  1 | yes           | nvarchar(25)  |
 | prop id               |                      |                  2 | no            | nvarchar(15)  |
 | boro                  |                      |                  3 | yes           | nvarchar(1)   |
