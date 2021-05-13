@@ -47,11 +47,11 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
 | acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
-| sourcefc              |                      |                 13 | no            | nvarchar(30)  |
+| sourcefc              |The source GIS feature class of the record                      |                 13 | no            | nvarchar(30)  |
 | created_date          |                      |                 14 | yes           | datetime      |
-| row_hash              |                      |                 15 | yes           | varbinary     |
-| gis_deleted           |                      |                 16 | no            | bit           |
-| shape                 |                      |                 17 | yes           | geometry      |
+| row_hash              |The SHA_256 hash of column values that functions as the record signature                      |                 15 | yes           | varbinary     |
+| gis_deleted           |A flag indicating whether the record was deleted from the source GIS feature class                      |                 16 | no            | bit           |
+| shape                 |The geometry of the record (if applicable)                      |                 17 | yes           | geometry      |
 
 ## tbl_ref_allsites_audit
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
@@ -68,9 +68,9 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
 | acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
-| sourcefc              |                      |                 13 | no            | nvarchar(30)  |
-| shape                 |                      |                 14 | yes           | geometry      |
-| gis_deleted           |                      |                 15 | yes           | bit           |
+| sourcefc              |The source GIS feature class of the record                      |                 13 | no            | nvarchar(30)  |
+| shape                 |The geometry of the record (if applicable)                      |                 14 | yes           | geometry      |
+| gis_deleted           |A flag indicating whether the record was deleted from the source GIS feature class                      |                 15 | yes           | bit           |
 | created_date          |                      |                 16 | yes           | datetime      |
 
 ## tbl_ref_allsites_nosync
@@ -88,10 +88,10 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
 | acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
-| sourcefc              |                      |                 13 | no            | nvarchar(30)  |
+| sourcefc              |The source GIS feature class of the record                        |                 13 | no            | nvarchar(30)  |
 | created_date          |                      |                 14 | yes           | datetime      |
 | sync_issue            |                      |                 15 | no            | nvarchar(500) |
-| row_hash              |                      |                 16 | yes           | varbinary     |
+| row_hash              |The SHA_256 hash of column values that functions as the record signature                       |                 16 | yes           | varbinary     |
 
 ## tbl_temp_ref_allsites
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
@@ -108,10 +108,10 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
 | acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
-| sourcefc              |                      |                 13 | no            | varchar(26)   |
-| shape                 |                      |                 14 | yes           | geometry      |
-| row_hash_origin       |                      |                 15 | yes           | varbinary     |
-| row_hash_dest         |                      |                 16 | yes           | varbinary     |
+| sourcefc              |The source GIS feature class of the record                      |                 13 | no            | varchar(26)   |
+| shape                 |The geometry of the record (if applicable)                      |                 14 | yes           | geometry      |
+| row_hash_origin       |The SHA_256 hash of column values that functions as the record signature from the origin data                      |                 15 | yes           | varbinary     |
+| row_hash_dest         |The SHA_256 hash of column values that functions as the record signature                       |                 16 | yes           | varbinary     |
 | dupflag               |                      |                 17 | no            | int           |
 | syncflag              |                      |                 18 | no            | int           |
 | n_propid              |                      |                 19 | yes           | int           |
