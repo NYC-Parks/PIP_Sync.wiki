@@ -1,7 +1,7 @@
 ## tbl_pip_allsites
 column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| prop id               |                      |                  1 | no            | nvarchar(15)  |
+| prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  1 | no            | nvarchar(15)  |
 | category              |                      |                  2 | yes           | nvarchar(128) |
 | sub-category          |                      |                  3 | yes           | nvarchar(40)  |
 | rated                 |                      |                  4 | no            | bit           |
@@ -17,7 +17,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | pip_allsites_audit_id |                      |                  1 | no            | int           |
-| prop id               |                      |                  2 | no            | nvarchar(15)  |
+| prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
 | category              |                      |                  3 | yes           | nvarchar(128) |
 | sub-category          |                      |                  4 | yes           | nvarchar(40)  |
 | rated                 |                      |                  5 | no            | bit           |
@@ -36,7 +36,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | propnum               |                      |                  1 | yes           | nvarchar(25)  |
-| prop id               |                      |                  2 | no            | nvarchar(15)  |
+| prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
 | boro                  |                      |                  3 | yes           | nvarchar(1)   |
 | ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
 | prop name             |                      |                  5 | yes           | nvarchar(128) |
@@ -57,7 +57,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | propnum               |                      |                  1 | yes           | nvarchar(25)  |
-| prop id               |                      |                  2 | no            | nvarchar(15)  |
+| prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
 | boro                  |                      |                  3 | yes           | nvarchar(1)   |
 | ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
 | prop name             |                      |                  5 | yes           | nvarchar(128) |
@@ -77,7 +77,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | propnum               |                      |                  1 | yes           | nvarchar(25)  |
-| prop id               |                      |                  2 | no            | nvarchar(15)  |
+| prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
 | boro                  |                      |                  3 | yes           | nvarchar(1)   |
 | ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
 | prop name             |                      |                  5 | yes           | nvarchar(128) |
@@ -97,7 +97,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | propnum               |                      |                  1 | yes           | nvarchar(25)  |
-| prop id               |                      |                  2 | yes           | nvarchar(25)  |
+| prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | yes           | nvarchar(25)  |
 | boro                  |                      |                  3 | yes           | nvarchar(1)   |
 | ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
 | prop name             |                      |                  5 | yes           | nvarchar(100) |
