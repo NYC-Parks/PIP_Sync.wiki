@@ -14,8 +14,8 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | rating category       |                      |                 11 | yes           | nvarchar(128) |
 
 ## tbl_pip_allsites_audit
-| table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
-|:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
+| column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | pip_allsites_audit_id |                      |                  1 | no            | int           |
 | prop id               |                      |                  2 | no            | nvarchar(15)  |
 | category              |                      |                  3 | yes           | nvarchar(128) |
