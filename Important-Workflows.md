@@ -7,3 +7,6 @@ All records between tbl_ref_allsites and tbl_pip_allsites are automatically sync
 Any changes to the tbl_pip_allsites table are tracked in the corresponding audit table tbl_pip_allsites_audit. This workflow captures all history associated for a site and provides the means to easily restore prior values to a record in tbl_pip_allsites. Example: The rated value of the rated column for B001 is changed from 1 (rated) to 0 (not rated), the audit table receives the entire row of previous values, the type of action (insert, update or delete) along with the login name for the user that performed the action.
 
 ## Auditing of tbl_ref_allsites
+
+## Records that don't sync
+Sometimes records from GIS don't push information into the tbl_ref_allsites table from the vw_pip_sync view. 
