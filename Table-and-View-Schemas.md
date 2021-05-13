@@ -2,12 +2,12 @@
 column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  1 | no            | nvarchar(15)  |
-| category              |                      |                  2 | yes           | nvarchar(128) |
-| sub-category          |                      |                  3 | yes           | nvarchar(40)  |
-| rated                 |                      |                  4 | no            | bit           |
-| reason not rated      |                      |                  5 | yes           | nvarchar(128) |
+| category              |Property rating category for Parks Inspection Program                      |                  2 | yes           | nvarchar(128) |
+| sub-category          |Property sub-category for Parks Inspection Program                      |                  3 | yes           | nvarchar(40)  |
+| rated                 |Indicates whether a property is inspected by the Parks Inspection Program                      |                  4 | no            | bit           |
+| reason not rated      |Comment that adds context to the "All Sites" table Rated field                      |                  5 | yes           | nvarchar(128) |
 | safety index          |                      |                  6 | yes           | smallint      |
-| comfortstation        |                      |                  7 | yes           | smallint      |
+| comfortstation        |Comfort Station located at the property                      |                  7 | yes           | smallint      |
 | comments              |                      |                  8 | yes           | nvarchar(255) |
 | created_date          |                      |                  9 | no            | datetime      |
 | site category         |                      |                 10 | yes           | nvarchar(128) |
@@ -18,12 +18,12 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | pip_allsites_audit_id |                      |                  1 | no            | int           |
 | prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
-| category              |                      |                  3 | yes           | nvarchar(128) |
-| sub-category          |                      |                  4 | yes           | nvarchar(40)  |
-| rated                 |                      |                  5 | no            | bit           |
-| reason not rated      |                      |                  6 | yes           | nvarchar(128) |
+| category              |Property rating category for Parks Inspection Program                      |                  3 | yes           | nvarchar(128) |
+| sub-category          |Property sub-category for Parks Inspection Program                      |                  4 | yes           | nvarchar(40)  |
+| rated                 |Indicates whether a property is inspected by the Parks Inspection Program                      |                  5 | no            | bit           |
+| reason not rated      |Comment that adds context to the "All Sites" table Rated field                      |                  6 | yes           | nvarchar(128) |
 | safety index          |                      |                  7 | yes           | smallint      |
-| comfortstation        |                      |                  8 | yes           | smallint      |
+| comfortstation        |Comfort Station located at the property                      |                  8 | yes           | smallint      |
 | comments              |                      |                  9 | yes           | nvarchar(255) |
 | created_date          |                      |                 10 | yes           | datetime      |
 | dml_verb              |                      |                 11 | yes           | nvarchar(1)   |
@@ -35,17 +35,17 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 ## tbl_ref_allsites
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| propnum               |                      |                  1 | yes           | nvarchar(25)  |
+| propnum               |Unique identification number for each park property.                      |                  1 | yes           | nvarchar(25)  |
 | prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
-| boro                  |                      |                  3 | yes           | nvarchar(1)   |
-| ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
-| prop name             |                      |                  5 | yes           | nvarchar(128) |
-| site name             |                      |                  6 | yes           | nvarchar(100) |
-| prop location         |                      |                  7 | yes           | nvarchar(128) |
-| site location         |                      |                  8 | yes           | nvarchar(128) |
-| jurisdiction          |                      |                  9 | yes           | nvarchar(25)  |
+| boro                  |Borough in which property is located                      |                  3 | yes           | nvarchar(1)   |
+| ampsdistrict          |Maintenance district                      |                  4 | yes           | nvarchar(25)  |
+| prop name             |Name of park property                      |                  5 | yes           | nvarchar(128) |
+| site name             |Name of park property or portion of a property                      |                  6 | yes           | nvarchar(100) |
+| prop location         |Description of park property location                      |                  7 | yes           | nvarchar(128) |
+| site location         |Description of park property or portion of property location                      |                  8 | yes           | nvarchar(128) |
+| jurisdiction          |Agency/Agencies with jurisdiction at property                      |                  9 | yes           | nvarchar(25)  |
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
-| acres                 |                      |                 11 | yes           | real          |
+| acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
 | sourcefc              |                      |                 13 | no            | nvarchar(30)  |
 | created_date          |                      |                 14 | yes           | datetime      |
@@ -56,17 +56,17 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 ## tbl_ref_allsites_audit
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| propnum               |                      |                  1 | yes           | nvarchar(25)  |
+| propnum               |Unique identification number for each park property.                      |                  1 | yes           | nvarchar(25)  |
 | prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
-| boro                  |                      |                  3 | yes           | nvarchar(1)   |
-| ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
-| prop name             |                      |                  5 | yes           | nvarchar(128) |
-| site name             |                      |                  6 | yes           | nvarchar(100) |
-| prop location         |                      |                  7 | yes           | nvarchar(128) |
-| site location         |                      |                  8 | yes           | nvarchar(128) |
-| jurisdiction          |                      |                  9 | yes           | nvarchar(25)  |
+| boro                  |Borough in which property is located                      |                  3 | yes           | nvarchar(1)   |
+| ampsdistrict          |Maintenance district                      |                  4 | yes           | nvarchar(25)  |
+| prop name             |Name of park property                      |                  5 | yes           | nvarchar(128) |
+| site name             |Name of park property or portion of a property                      |                  6 | yes           | nvarchar(100) |
+| prop location         |Description of park property location                      |                  7 | yes           | nvarchar(128) |
+| site location         |Description of park property or portion of property location                      |                  8 | yes           | nvarchar(128) |
+| jurisdiction          |Agency/Agencies with jurisdiction at property                      |                  9 | yes           | nvarchar(25)  |
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
-| acres                 |                      |                 11 | yes           | real          |
+| acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
 | sourcefc              |                      |                 13 | no            | nvarchar(30)  |
 | shape                 |                      |                 14 | yes           | geometry      |
@@ -76,17 +76,17 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 ## tbl_ref_allsites_nosync
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| propnum               |                      |                  1 | yes           | nvarchar(25)  |
+| propnum               |Unique identification number for each park property.                      |                  1 | yes           | nvarchar(25)  |
 | prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | no            | nvarchar(15)  |
-| boro                  |                      |                  3 | yes           | nvarchar(1)   |
-| ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
-| prop name             |                      |                  5 | yes           | nvarchar(128) |
-| site name             |                      |                  6 | yes           | nvarchar(100) |
-| prop location         |                      |                  7 | yes           | nvarchar(128) |
-| site location         |                      |                  8 | yes           | nvarchar(128) |
-| jurisdiction          |                      |                  9 | yes           | nvarchar(25)  |
+| boro                  |Borough in which property is located                      |                  3 | yes           | nvarchar(1)   |
+| ampsdistrict          |Maintenance district                      |                  4 | yes           | nvarchar(25)  |
+| prop name             |Name of park property                      |                  5 | yes           | nvarchar(128) |
+| site name             |Name of park property or portion of a property                      |                  6 | yes           | nvarchar(100) |
+| prop location         |Description of park property location                      |                  7 | yes           | nvarchar(128) |
+| site location         |Description of park property or portion of property location                      |                  8 | yes           | nvarchar(128) |
+| jurisdiction          |Agency/Agencies with jurisdiction at property                      |                  9 | yes           | nvarchar(25)  |
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
-| acres                 |                      |                 11 | yes           | real          |
+| acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
 | sourcefc              |                      |                 13 | no            | nvarchar(30)  |
 | created_date          |                      |                 14 | yes           | datetime      |
@@ -96,17 +96,17 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 ## tbl_temp_ref_allsites
 | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| propnum               |                      |                  1 | yes           | nvarchar(25)  |
+| propnum               |Unique identification number for each park property.                      |                  1 | yes           | nvarchar(25)  |
 | prop id               |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added.                      |                  2 | yes           | nvarchar(25)  |
-| boro                  |                      |                  3 | yes           | nvarchar(1)   |
-| ampsdistrict          |                      |                  4 | yes           | nvarchar(25)  |
-| prop name             |                      |                  5 | yes           | nvarchar(100) |
-| site name             |                      |                  6 | yes           | nvarchar(100) |
-| prop location         |                      |                  7 | yes           | nvarchar(100) |
-| site location         |                      |                  8 | yes           | nvarchar(100) |
-| jurisdiction          |                      |                  9 | yes           | nvarchar(25)  |
+| boro                  |Borough in which property is located                      |                  3 | yes           | nvarchar(1)   |
+| ampsdistrict          |Maintenance district                      |                  4 | yes           | nvarchar(25)  |
+| prop name             |Name of park property                      |                  5 | yes           | nvarchar(100) |
+| site name             |Name of park property or portion of a property                      |                  6 | yes           | nvarchar(100) |
+| prop location         |Description of park property location                      |                  7 | yes           | nvarchar(100) |
+| site location         |Description of park property or portion of property location                      |                  8 | yes           | nvarchar(100) |
+| jurisdiction          |Agency/Agencies with jurisdiction at property                      |                  9 | yes           | nvarchar(25)  |
 | typecategory          |                      |                 10 | yes           | nvarchar(100) |
-| acres                 |                      |                 11 | yes           | real          |
+| acres                 |Acres of property                      |                 11 | yes           | real          |
 | gisobjid              |                      |                 12 | yes           | int           |
 | sourcefc              |                      |                 13 | no            | varchar(26)   |
 | shape                 |                      |                 14 | yes           | geometry      |
