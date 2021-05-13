@@ -1,25 +1,25 @@
-| table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
-|:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| tbl_pip_allsites        | prop id               |                      |                  1 | no            | nvarchar(15)  |
-| tbl_pip_allsites        | category              |                      |                  2 | yes           | nvarchar(128) |
-| tbl_pip_allsites        | sub-category          |                      |                  3 | yes           | nvarchar(40)  |
-| tbl_pip_allsites        | rated                 |                      |                  4 | no            | bit           |
-| tbl_pip_allsites        | reason not rated      |                      |                  5 | yes           | nvarchar(128) |
-| tbl_pip_allsites        | safety index          |                      |                  6 | yes           | smallint      |
-| tbl_pip_allsites        | comfortstation        |                      |                  7 | yes           | smallint      |
-| tbl_pip_allsites        | comments              |                      |                  8 | yes           | nvarchar(255) |
-| tbl_pip_allsites        | created_date          |                      |                  9 | no            | datetime      |
-| tbl_pip_allsites        | site category         |                      |                 10 | yes           | nvarchar(128) |
-| tbl_pip_allsites        | rating category       |                      |                 11 | yes           | nvarchar(128) |
+column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
+| prop id               |                      |                  1 | no            | nvarchar(15)  |
+| category              |                      |                  2 | yes           | nvarchar(128) |
+| sub-category          |                      |                  3 | yes           | nvarchar(40)  |
+| rated                 |                      |                  4 | no            | bit           |
+| reason not rated      |                      |                  5 | yes           | nvarchar(128) |
+| safety index          |                      |                  6 | yes           | smallint      |
+| comfortstation        |                      |                  7 | yes           | smallint      |
+| comments              |                      |                  8 | yes           | nvarchar(255) |
+| created_date          |                      |                  9 | no            | datetime      |
+| site category         |                      |                 10 | yes           | nvarchar(128) |
+| rating category       |                      |                 11 | yes           | nvarchar(128) |
 
 | table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
 |:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
-| tbl_pip_allsites_audit  | pip_allsites_audit_id |                      |                  1 | no            | int           |
-| tbl_pip_allsites_audit  | prop id               |                      |                  2 | no            | nvarchar(15)  |
-| tbl_pip_allsites_audit  | category              |                      |                  3 | yes           | nvarchar(128) |
-| tbl_pip_allsites_audit  | sub-category          |                      |                  4 | yes           | nvarchar(40)  |
-| tbl_pip_allsites_audit  | rated                 |                      |                  5 | no            | bit           |
-| tbl_pip_allsites_audit  | reason not rated      |                      |                  6 | yes           | nvarchar(128) |
+| pip_allsites_audit_id |                      |                  1 | no            | int           |
+| prop id               |                      |                  2 | no            | nvarchar(15)  |
+| category              |                      |                  3 | yes           | nvarchar(128) |
+| sub-category          |                      |                  4 | yes           | nvarchar(40)  |
+| rated                 |                      |                  5 | no            | bit           |
+|  reason not rated      |                      |                  6 | yes           | nvarchar(128) |
 | tbl_pip_allsites_audit  | safety index          |                      |                  7 | yes           | smallint      |
 | tbl_pip_allsites_audit  | comfortstation        |                      |                  8 | yes           | smallint      |
 | tbl_pip_allsites_audit  | comments              |                      |                  9 | yes           | nvarchar(255) |
