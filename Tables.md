@@ -4,6 +4,8 @@
 
 **tbl_ref_allsites_nosync** - This table stores a subset of data from ParksGIS associated with duplicative sites that were excluded from tbl_ref_allsites. This table is not managed by OMP, rather it functions as a source of record to be used elsewhere in their database.
 
+**tbl_temp_ref_allsites** - Due to limitations of views, this table stores all data from the vw_pip_sync view in addition to flags generated from error handling logic.
+
 # Data Tables
 
 **tbl_pip_allsites** - This table contains data, specific to a site for the purposes of the Park Inspection Program (PIP). This data is managed directly in the database by OMP.
