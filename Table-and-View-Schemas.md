@@ -27,8 +27,8 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | comments              |General notes associated with the property to assist park inspectors and analysts                      |                  9 | yes           | nvarchar(255) |
 | created_date          |The date on which the record was created in tbl_pip_allsites                      |                 10 | yes           | datetime      |
 | dml_verb              |An indicator of the type of transaction that wrote the record to the table (i = insert, u = update, d = delete)                      |                 11 | yes           | nvarchar(1)   |
-| updated_date          |                      |                 12 | yes           | datetime      |
-| updated_user          |                      |                 13 | yes           | nvarchar(20)  |
+| updated_date          |The date on which the record was added to the table                      |                 12 | yes           | datetime      |
+| updated_user          |The username that updated the record                      |                 13 | yes           | nvarchar(20)  |
 | site category         |                      |                 14 | yes           | nvarchar(128) |
 | rating category       |                      |                 15 | yes           | nvarchar(128) |
 
