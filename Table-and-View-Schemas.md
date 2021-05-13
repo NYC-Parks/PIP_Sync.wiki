@@ -8,8 +8,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | reason not rated      |Comment that adds context to the "All Sites" table Rated field                      |                  5 | yes           | nvarchar(128) |
 | safety index          |Number of inspectors assigned to inspection |                  6 | yes           | smallint      |
 | comfortstation        |Comfort Station located at the property                      |                  7 | yes           | smallint      |
-| comments              |General notes associated with the property to assist park inspectors and analysts
-                      |                  8 | yes           | nvarchar(255) |
+| comments              |General notes associated with the property to assist park inspectors and analysts                      |                  8 | yes           | nvarchar(255) |
 | created_date          |The date on which the record was created in tbl_pip_allsites                       |                  9 | no            | datetime      |
 | site category         |                      |                 10 | yes           | nvarchar(128) |
 | rating category       |                      |                 11 | yes           | nvarchar(128) |
@@ -25,8 +24,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | reason not rated      |Comment that adds context to the "All Sites" table Rated field                      |                  6 | yes           | nvarchar(128) |
 | safety index          |Number of inspectors assigned to inspection |                  7 | yes           | smallint      |
 | comfortstation        |Comfort Station located at the property                      |                  8 | yes           | smallint      |
-| comments              |General notes associated with the property to assist park inspectors and analysts
-                      |                  9 | yes           | nvarchar(255) |
+| comments              |General notes associated with the property to assist park inspectors and analysts                      |                  9 | yes           | nvarchar(255) |
 | created_date          |The date on which the record was created in tbl_pip_allsites                      |                 10 | yes           | datetime      |
 | dml_verb              |An indicator of the type of transaction that wrote the record to the table (insert, update, delete)                      |                 11 | yes           | nvarchar(1)   |
 | updated_date          |                      |                 12 | yes           | datetime      |
