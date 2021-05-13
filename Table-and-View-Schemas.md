@@ -11,6 +11,9 @@
 | tbl_pip_allsites        | created_date          |                      |                  9 | no            | datetime      |
 | tbl_pip_allsites        | site category         |                      |                 10 | yes           | nvarchar(128) |
 | tbl_pip_allsites        | rating category       |                      |                 11 | yes           | nvarchar(128) |
+
+| table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | tbl_pip_allsites_audit  | pip_allsites_audit_id |                      |                  1 | no            | int           |
 | tbl_pip_allsites_audit  | prop id               |                      |                  2 | no            | nvarchar(15)  |
 | tbl_pip_allsites_audit  | category              |                      |                  3 | yes           | nvarchar(128) |
@@ -26,6 +29,10 @@
 | tbl_pip_allsites_audit  | updated_user          |                      |                 13 | yes           | nvarchar(20)  |
 | tbl_pip_allsites_audit  | site category         |                      |                 14 | yes           | nvarchar(128) |
 | tbl_pip_allsites_audit  | rating category       |                      |                 15 | yes           | nvarchar(128) |
+
+
+| table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | tbl_ref_allsites        | propnum               |                      |                  1 | yes           | nvarchar(25)  |
 | tbl_ref_allsites        | prop id               |                      |                  2 | no            | nvarchar(15)  |
 | tbl_ref_allsites        | boro                  |                      |                  3 | yes           | nvarchar(1)   |
@@ -59,6 +66,9 @@
 | tbl_ref_allsites_audit  | shape                 |                      |                 14 | yes           | geometry      |
 | tbl_ref_allsites_audit  | gis_deleted           |                      |                 15 | yes           | bit           |
 | tbl_ref_allsites_audit  | created_date          |                      |                 16 | yes           | datetime      |
+
+| table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | tbl_ref_allsites_nosync | propnum               |                      |                  1 | yes           | nvarchar(25)  |
 | tbl_ref_allsites_nosync | prop id               |                      |                  2 | no            | nvarchar(15)  |
 | tbl_ref_allsites_nosync | boro                  |                      |                  3 | yes           | nvarchar(1)   |
@@ -75,6 +85,9 @@
 | tbl_ref_allsites_nosync | created_date          |                      |                 14 | yes           | datetime      |
 | tbl_ref_allsites_nosync | sync_issue            |                      |                 15 | no            | nvarchar(500) |
 | tbl_ref_allsites_nosync | row_hash              |                      |                 16 | yes           | varbinary     |
+
+| table_name              | column_name           | column_description   |   ordinal_position | is_nullable   | data_type     |
+|:------------------------|:----------------------|:---------------------|-------------------:|:--------------|:--------------|
 | tbl_temp_ref_allsites   | propnum               |                      |                  1 | yes           | nvarchar(25)  |
 | tbl_temp_ref_allsites   | prop id               |                      |                  2 | yes           | nvarchar(25)  |
 | tbl_temp_ref_allsites   | boro                  |                      |                  3 | yes           | nvarchar(1)   |
