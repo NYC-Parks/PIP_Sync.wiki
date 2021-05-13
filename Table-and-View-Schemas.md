@@ -26,7 +26,7 @@ column_name           | column_description   |   ordinal_position | is_nullable 
 | comfortstation        |Comfort Station located at the property                      |                  8 | yes           | smallint      |
 | comments              |General notes associated with the property to assist park inspectors and analysts                      |                  9 | yes           | nvarchar(255) |
 | created_date          |The date on which the record was created in tbl_pip_allsites                      |                 10 | yes           | datetime      |
-| dml_verb              |An indicator of the type of transaction that wrote the record to the table (insert, update, delete)                      |                 11 | yes           | nvarchar(1)   |
+| dml_verb              |An indicator of the type of transaction that wrote the record to the table (i = insert, u = update, d = delete)                      |                 11 | yes           | nvarchar(1)   |
 | updated_date          |                      |                 12 | yes           | datetime      |
 | updated_user          |                      |                 13 | yes           | nvarchar(20)  |
 | site category         |                      |                 14 | yes           | nvarchar(128) |
