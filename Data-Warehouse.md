@@ -30,6 +30,7 @@ The below table lists all views and tables that are similar to the Allsites view
 |CSCount|X|X|X|
 |GISPARKDISTRICT|X|X||
 |GSGroupProject|X|X||
+|GSGroup|||X|
 |Map____Hagstrom_|X|X|X|
 |Map_Grid__Hagstrom_|X|X|X|
 |PermitDistrict|X|X|X|
