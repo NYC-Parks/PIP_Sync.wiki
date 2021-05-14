@@ -44,7 +44,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | prop location         |Description of park property location| yes           | nvarchar(128) |
 | site location         |Description of park property or portion of property location| yes           | nvarchar(128) |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
-| typecategory          || yes           | nvarchar(100) |
+| typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
 | gisobjid              || yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | nvarchar(30)  |
@@ -65,7 +65,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | prop location         |Description of park property location| yes           | nvarchar(128) |
 | site location         |Description of park property or portion of property location| yes           | nvarchar(128) |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
-| typecategory          || yes           | nvarchar(100) |
+| typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
 | gisobjid              || yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | nvarchar(30)  |
@@ -85,7 +85,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | prop location         |Description of park property location| yes           | nvarchar(128) |
 | site location         |Description of park property or portion of property location| yes           | nvarchar(128) |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
-| typecategory          || yes           | nvarchar(100) |
+| typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
 | gisobjid              || yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | nvarchar(30)  |
@@ -105,7 +105,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | prop location         |Description of park property location| yes           | nvarchar(100) |
 | site location         |Description of park property or portion of property location| yes           | nvarchar(100) |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
-| typecategory          || yes           | nvarchar(100) |
+| typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
 | gisobjid              || yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | varchar(26)   |
