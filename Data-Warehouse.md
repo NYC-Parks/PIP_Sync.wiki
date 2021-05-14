@@ -26,7 +26,7 @@ pipCreated|X|
 GISCreated||
 Category|X|
 SubCategory|X|
-Comments|X|
+Comments||
 comments_1|X|
 PIP_Ratble|X|
 Reason_Not_Rated|X|
@@ -43,7 +43,7 @@ Safety_Index|X|
 Map___Hagstrom_|X|
 Map_Grid__Hagstrom_|X|
 TypeCategory||
-ComfortStation||
+ComfortStation|X|
 CouncilDistrict|X|
 ZipCode|X|
 PIPZipCode|X|
