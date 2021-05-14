@@ -115,3 +115,11 @@ column_name           | column_description   |is_nullable   | data_type     |
 | dupflag               |An indicator of how duplicate records will be handled during the sync process. A value of 0 indicates that the prop id of the record is unique within and between the source GIS feature classes. A value 1 indicates that the record is duplicated between two source GIS feature classes, the sync flag should also be consulted for records. A value 2 indicates that the record is at a minimum a triplicate and may be duplicated within the same source GIS feature classes and/or between two or more source GIS feature classes, these records will always end up in the tbl_ref_allsites_nosync table.| no            | int           |
 | syncflag              |An indicator of which record to sync in the event that a duplicate exists. If a duplicate prop id exist between property_evw and restrictivedeclarationsite_evw then the record with the sourcefc = 'property' is assigned a value of 1. If a duplicate prop id exists between structure_evw and property_evw, zone_evw, playground_evw or greenstreet_evw then the records with a sourcefc in('property', 'zone', 'playground', 'greenstreet' are assigned a value of 1. All other records are assigned a value of 0.| no            | int           |
 | n_propid              |A count of the number of times that a prop id after performing a union of all the source GIS feature classes| yes           | int           |
+
+## vw_pip_sync
+| column_name           | column_description   | is_nullable   | data_type     |
+|:----------------------|:---------------------|:--------------|:--------------|
+
+## allsites
+| column_name           | column_description   | is_nullable   | data_type     |
+|:----------------------|:---------------------|:--------------|:--------------|
