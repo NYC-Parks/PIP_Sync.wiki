@@ -10,8 +10,8 @@ column_name           | column_description   |is_nullable   | data_type     |
 | comfortstation        |Comfort Station located at the property| yes           | smallint      |
 | comments              |General notes associated with the property to assist park inspectors and analysts| yes           | nvarchar(255) |
 | created_date          |The date on which the record was first inserted into the tbl_pip_allsites table| no            | datetime      |
-| site category         |Describes the type of the property based on on use according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(128) |
-| rating category       || yes           | nvarchar(128) |
+| site category         |For records with sourcefc = 'property', the type of the property based on on use according to the Planning and Development Division of the New York City Department of Parks and Recreation otherwise the value is assigned by OMP| yes           | nvarchar(128) |
+| rating category       |The ratings standard applied to site for the Parks Inspection Program (PIP)| yes           | nvarchar(128) |
 
 ## tbl_pip_allsites_audit
 | column_name           | column_description   |is_nullable   | data_type     |
@@ -29,8 +29,8 @@ column_name           | column_description   |is_nullable   | data_type     |
 | dml_verb              |An indicator of the type of transaction that wrote the record to the table (i = insert, u = update, d = delete)| yes           | nvarchar(1)   |
 | updated_date          |The date on which the record was added to the table| yes           | datetime      |
 | updated_user          |The username that updated the record| yes           | nvarchar(20)  |
-| site category         |Describes the type of the property based on on use according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(128) |
-| rating category       || yes           | nvarchar(128) |
+| site category         |For records with sourcefc = 'property', the type of the property based on on use according to the Planning and Development Division of the New York City Department of Parks and Recreation otherwise the value is assigned by OMP| yes           | nvarchar(128) |
+| rating category       |The ratings standard applied to site for the Parks Inspection Program (PIP| yes           | nvarchar(128) |
 
 ## tbl_ref_allsites
 | column_name           | column_description   |is_nullable   | data_type     |
