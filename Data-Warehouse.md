@@ -18,57 +18,35 @@ The below table lists all views and tables that are similar to the Allsites view
 |tbl_allsites_pip_static2|parksgis|table||
 
 ## Source Tables/Views (for vw_pip_sync) require column removal
-|Table Name|Database|Object Type|Columns to Remove|
-|----------|--------|-----------|-----------|
-|property_evw|parksgis|view||
-|property|parksgis|table||
-|playground_evw|parksgis|view||
-|playground|parksgis|table||
-|greenstreet_evw|parksgis|view||
-|greenstreet|parksgis|table||
-|zone_evw|parksgis|view||
-|zone|parksgis|table||
-|golfcourse_evw|parksgis|view||
-|golfcourse|parksgis|table||
-|schoolyard_to_playground_evw|parksgis|view||
-|schoolyard_to_playground|parksgis|table||
-|structure_evw|parksgis|view||
-|structure|parksgis|table||
-|unmapped_gisallsites_evw|parksgis|view||
-|unmapped_gisallsites|parksgis|table||
-|restrictivedeclarationsite_evw|parksgis|view||
-|restrictivedeclarationsite|parksgis|table||
 
 |Column Name|property_evw|playground_evw|greenstreet_evw|zone_evw|golfcourse_evw|schoolyard_to_playground_evw|structure_evw|unmapped_gisallsites_evw|restrictivedeclarationsite_evw|
 |-----------|------------|--------------|---------------|--------|--------------|----------------------------|-------------|------------------------|----------------------|
-GISDistrict
-PermitDistrict
-GISBoro
-GIS Site Location
-CSCount
-PIP_PROP_ID
-pipCreated
-GISCreated
-Category
-Sub-Category
-Comments
-Rated
-Reason Not Rated
-Sub-Properties Rated
-Sub-Property
-GSGroupProject
-LastInspection
-LastInspectDate
-LastInspectedSeason
-LastInspectedRound
-LastInspectYear
-Sort
-Safety Index
-Map # (Hagstrom)
-Map Grid (Hagstrom)
-Council District
-ZipCode
-PIPZipCode
-COMMUNITYBOARD
-TypeCategory
-ComfortStation
+CSCount|X|
+pipCreated|X|
+GISCreated||
+Category|X|
+SubCategory|X|
+Comments|X|
+comments_1|X|
+PIP_Ratble|X|
+Reason_Not_Rated|X|
+Sub_Properties_Rated|X|
+Sub_Property|X|
+GSGroupProject|X|
+LastInspection||
+LastInspectDate||
+LastInspectedSeason||
+LastInspectedRound||
+LastInspectYear||
+Sort|X|
+Safety_Index|X|
+Map___Hagstrom_|X|
+Map_Grid__Hagstrom_|X|
+TypeCategory||
+ComfortStation||
+CouncilDistrict|X|
+ZipCode|X|
+PIPZipCode|X|
+COMMUNITYBOARD|X|
+PermitDistrict|X|
+|GISPARKDISTRICT|X|
