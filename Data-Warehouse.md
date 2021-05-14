@@ -36,8 +36,12 @@ The below table lists all views and tables that are similar to the Allsites view
 |PIP_Ratble|X|X|X|
 |pipCreated|X|X|X|
 |PIPZipCode|X|X|X|
+|Prop_Location|X|X|X|
+|Prop_Name|X|X|X|
 |Reason_Not_Rated|X|X|X|
 |Safety_Index|X|X|X|
+|Site_Location|X|X|X|
+|Site_Name|X|X|X|
 |Sort|X|X|X|
 |Sub_Properties_Rated|X|X|X|
 |Sub_Property|X|X|X|
