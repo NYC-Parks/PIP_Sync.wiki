@@ -25,7 +25,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | safety index          |Number of inspectors assigned to inspection| yes           | smallint      |
 | comfortstation        |Comfort Station located at the property| yes           | smallint      |
 | comments              |General notes associated with the property to assist park inspectors and analysts| yes           | nvarchar(255) |
-| created_date          |The date on which the record was created in tbl_pip_allsites| yes           | datetime      |
+| created_date          |The date on which the record was first inserted into the tbl_ref_allsites table| yes           | datetime      |
 | dml_verb              |An indicator of the type of transaction that wrote the record to the table (i = insert, u = update, d = delete)| yes           | nvarchar(1)   |
 | updated_date          |The date on which the record was added to the table| yes           | datetime      |
 | updated_user          |The username that updated the record| yes           | nvarchar(20)  |
@@ -46,9 +46,9 @@ column_name           | column_description   |is_nullable   | data_type     |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
 | typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
-| gisobjid              || yes           | int           |
+| gisobjid              |The unique identifier assigned to a record in GIS when it is synced with AMPS| yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | nvarchar(30)  |
-| created_date          || yes           | datetime      |
+| created_date          |The date on which the record was first inserted into the tbl_ref_allsites table| yes           | datetime      |
 | row_hash              |The SHA_256 hash of column values that functions as the record signature| yes           | varbinary     |
 | gis_deleted           |A flag indicating whether the record was deleted from the source GIS feature class| no            | bit           |
 | shape                 |The geometry of the record (if applicable)| yes           | geometry      |
@@ -67,7 +67,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
 | typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
-| gisobjid              || yes           | int           |
+| gisobjid              |The unique identifier assigned to a record in GIS when it is synced with AMPS| yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | nvarchar(30)  |
 | shape                 |The geometry of the record (if applicable)| yes           | geometry      |
 | gis_deleted           |A flag indicating whether the record was deleted from the source GIS feature class| yes           | bit           |
@@ -87,7 +87,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
 | typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
-| gisobjid              || yes           | int           |
+| gisobjid              |The unique identifier assigned to a record in GIS when it is synced with AMPS| yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | nvarchar(30)  |
 | created_date          || yes           | datetime      |
 | sync_issue            || no            | nvarchar(500) |
@@ -107,7 +107,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | jurisdiction          |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
 | typecategory          |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
 | acres                 |Acres of property| yes           | real          |
-| gisobjid              || yes           | int           |
+| gisobjid              |The unique identifier assigned to a record in GIS when it is synced with AMPS| yes           | int           |
 | sourcefc              |The source GIS feature class of the record| no            | varchar(26)   |
 | shape                 |The geometry of the record (if applicable)| yes           | geometry      |
 | row_hash_origin       |The SHA_256 hash of column values that functions as the record signature from the origin data| yes           | varbinary     |
