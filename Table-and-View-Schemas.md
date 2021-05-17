@@ -117,9 +117,81 @@ column_name           | column_description   |is_nullable   | data_type     |
 | n_propid              |A count of the number of times that a prop id after performing a union of all the source GIS feature classes| yes           | int           |
 
 ## vw_pip_sync
-| column_name           | column_description   | is_nullable   | data_type     |
-|:----------------------|:---------------------|:--------------|:--------------|
+| table_name   | column_name          | column_description   | is_nullable   | data_type     |
+|:-------------|:---------------------|:---------------------|:--------------|:--------------|
+| vw_pip_sync  | objectid             |                      | yes           | bigint        |
+| vw_pip_sync  | propnum              |                      | yes           | nvarchar(25)  |
+| vw_pip_sync  | prop id              |                      | yes           | nvarchar(25)  |
+| vw_pip_sync  | boro                 |                      | yes           | nvarchar(1)   |
+| vw_pip_sync  | ampsdistrict         |                      | yes           | nvarchar(25)  |
+| vw_pip_sync  | prop name            |                      | yes           | nvarchar(100) |
+| vw_pip_sync  | site name            |                      | yes           | nvarchar(100) |
+| vw_pip_sync  | prop location        |                      | yes           | nvarchar(100) |
+| vw_pip_sync  | site location        |                      | yes           | nvarchar(100) |
+| vw_pip_sync  | jurisdiction         |                      | yes           | nvarchar(25)  |
+| vw_pip_sync  | typecategory         |                      | yes           | nvarchar(100) |
+| vw_pip_sync  | acres                |                      | yes           | real          |
+| vw_pip_sync  | gisobjid             |                      | yes           | int           |
+| vw_pip_sync  | sourcefc             |                      | no            | varchar(26)   |
+| vw_pip_sync  | featurestatus        |                      | yes           | nvarchar(20)  |
+| vw_pip_sync  | shape                |                      | yes           | geometry      |
+| vw_pip_sync  | row_hash             |                      | yes           | varbinary     |
+| vw_pip_sync  | n_propid             |                      | yes           | int           |
+| vw_pip_sync  | n_propid_within      |                      | yes           | int           |
 
 ## allsites
 | column_name           | column_description   | is_nullable   | data_type     |
 |:----------------------|:---------------------|:--------------|:--------------|
+| ALLSITES     | objectid             |                      | yes           | bigint        |
+| ALLSITES     | propnum              |                      | yes           | nvarchar(25)  |
+| ALLSITES     | prop id              |                      | no            | nvarchar(15)  |
+| ALLSITES     | boro                 |                      | yes           | nvarchar(1)   |
+| ALLSITES     | district             |                      | yes           | nvarchar(25)  |
+| ALLSITES     | ampsdistrict         |                      | yes           | nvarchar(25)  |
+| ALLSITES     | prop name            |                      | yes           | nvarchar(128) |
+| ALLSITES     | site name            |                      | yes           | nvarchar(100) |
+| ALLSITES     | prop location        |                      | yes           | nvarchar(128) |
+| ALLSITES     | site location        |                      | yes           | nvarchar(128) |
+| ALLSITES     | acres                |                      | yes           | real          |
+| ALLSITES     | category             |                      | yes           | nvarchar(128) |
+| ALLSITES     | sub-category         |                      | yes           | nvarchar(40)  |
+| ALLSITES     | comments             |                      | yes           | nvarchar(255) |
+| ALLSITES     | rated                |                      | yes           | bit           |
+| ALLSITES     | reason not rated     |                      | yes           | nvarchar(128) |
+| ALLSITES     | sub-properties rated |                      | yes           | smallint      |
+| ALLSITES     | sub-property         |                      | yes           | bit           |
+| ALLSITES     | site category        |                      | yes           | nvarchar(128) |
+| ALLSITES     | rating category      |                      | yes           | nvarchar(128) |
+| ALLSITES     | gsgroupproject       |                      | yes           | nvarchar(24)  |
+| ALLSITES     | lastinspection       |                      | yes           | int           |
+| ALLSITES     | lastinspectdate      |                      | yes           | smalldatetime |
+| ALLSITES     | lastinspectedseason  |                      | yes           | nvarchar(10)  |
+| ALLSITES     | lastinspectedround   |                      | yes           | tinyint       |
+| ALLSITES     | lastinspectyear      |                      | yes           | int           |
+| ALLSITES     | sort                 |                      | yes           | int           |
+| ALLSITES     | safety index         |                      | yes           | smallint      |
+| ALLSITES     | map # (hagstrom)     |                      | yes           | smallint      |
+| ALLSITES     | map grid (hagstrom)  |                      | yes           | nvarchar(128) |
+| ALLSITES     | council district     |                      | yes           | nvarchar(50)  |
+| ALLSITES     | zipcode              |                      | yes           | nvarchar(110) |
+| ALLSITES     | pipzipcode           |                      | yes           | nvarchar(128) |
+| ALLSITES     | communityboard       |                      | yes           | nvarchar(50)  |
+| ALLSITES     | typecategory         |                      | yes           | nvarchar(100) |
+| ALLSITES     | jurisdiction         |                      | yes           | nvarchar(25)  |
+| ALLSITES     | nysassembly          |                      | yes           | nvarchar(50)  |
+| ALLSITES     | nyssenate            |                      | yes           | nvarchar(50)  |
+| ALLSITES     | uscongress           |                      | yes           | nvarchar(50)  |
+| ALLSITES     | precinct             |                      | yes           | int           |
+| ALLSITES     | comfortstation       |                      | yes           | smallint      |
+| ALLSITES     | cscount              |                      | yes           | int           |
+| ALLSITES     | pip_prop_id          |                      | yes           | nvarchar(15)  |
+| ALLSITES     | pipcreated           |                      | yes           | datetime      |
+| ALLSITES     | giscreated           |                      | yes           | datetime      |
+| ALLSITES     | gis_retired          |                      | yes           | nvarchar(5)   |
+| ALLSITES     | gisdistrict          |                      | yes           | nvarchar(25)  |
+| ALLSITES     | permitdistrict       |                      | yes           | nvarchar(25)  |
+| ALLSITES     | gisboro              |                      | yes           | nvarchar(15)  |
+| ALLSITES     | gis site location    |                      | yes           | nvarchar(100) |
+| ALLSITES     | sourcefc             |                      | no            | nvarchar(30)  |
+| ALLSITES     | gisobjid             |                      | yes           | int           |
+| ALLSITES     | shape                |                      | yes           | geometry      |
