@@ -114,30 +114,30 @@ column_name           | column_description   |is_nullable   | data_type     |
 | row_hash_dest         |The SHA_256 hash of column values that functions as the record signature| yes           | varbinary     |
 | dupflag               |An indicator of how duplicate records will be handled during the sync process. A value of 0 indicates that the prop id of the record is unique within and between the source GIS feature classes. A value 1 indicates that the record is duplicated between two source GIS feature classes, the sync flag should also be consulted for records. A value 2 indicates that the record is at a minimum a triplicate and may be duplicated within the same source GIS feature classes and/or between two or more source GIS feature classes, these records will always end up in the tbl_ref_allsites_nosync table.| no            | int           |
 | syncflag              |An indicator of which record to sync in the event that a duplicate exists. If a duplicate prop id exist between property_evw and restrictivedeclarationsite_evw then the record with the sourcefc = 'property' is assigned a value of 1. If a duplicate prop id exists between structure_evw and property_evw, zone_evw, playground_evw or greenstreet_evw then the records with a sourcefc in('property', 'zone', 'playground', 'greenstreet' are assigned a value of 1. All other records are assigned a value of 0.| no            | int           |
-| n_propid              |A count of the number of times that a prop id after performing a union of all the source GIS feature classes| yes           | int           |
+| n_propid              |A count of the number of times that a prop id appears between all the source GIS feature classes| yes           | int           |
 
 ## vw_pip_sync
 | column_name           | column_description   | is_nullable   | data_type     |
 |:----------------------|:---------------------|:--------------|:--------------|
 | objectid             |                      | yes           | bigint        |
-| propnum              |                      | yes           | nvarchar(25)  |
-| prop id              |                      | yes           | nvarchar(25)  |
-| boro                 |                      | yes           | nvarchar(1)   |
-| ampsdistrict         |                      | yes           | nvarchar(25)  |
-| prop name            |                      | yes           | nvarchar(100) |
-| site name            |                      | yes           | nvarchar(100) |
-| prop location        |                      | yes           | nvarchar(100) |
-| site location        |                      | yes           | nvarchar(100) |
-| jurisdiction         |                      | yes           | nvarchar(25)  |
-| typecategory         |                      | yes           | nvarchar(100) |
-| acres                |                      | yes           | real          |
-| gisobjid             |                      | yes           | int           |
-| sourcefc             |                      | no            | varchar(26)   |
- featurestatus        |                      | yes           | nvarchar(20)  |
-| shape                |                      | yes           | geometry      |
-| row_hash             |                      | yes           | varbinary     |
-| n_propid             |                      | yes           | int           |
-| n_propid_within      |                      | yes           | int           |
+| propnum              |Unique identification number for each park property                      | yes           | nvarchar(25)  |
+| prop id              |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added| yes           | nvarchar(25)  |
+| boro                 |Borough in which property is located| yes           | nvarchar(1)   |
+| ampsdistrict         |NYC Parks Maintenance district| yes           | nvarchar(25)  |
+| prop name            |Name of park property| yes           | nvarchar(100) |
+| site name            |Name of park property or portion of a property| yes           | nvarchar(100) |
+| prop location        |Description of park property location| yes           | nvarchar(100) |
+| site location        |Description of park property or portion of property location| yes           | nvarchar(100) |
+| jurisdiction         |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
+| typecategory         |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
+| acres                |Acres of property| yes           | real          |
+| gisobjid             |The unique identifier assigned to a record in GIS when it is synced with AMPS| yes           | int           |
+| sourcefc             |The source GIS feature class of the record| no            | varchar(26)   |
+| featurestatus        |                      | yes           | nvarchar(20)  |
+| shape                |The geometry of the record (if applicable)| yes           | geometry      |
+| row_hash             |The SHA_256 hash of column values that functions as the record signature| yes           | varbinary     |
+| n_propid             |A count of the number of times that a prop id appears between all the source GIS feature classes| yes           | int           |
+| n_propid_within      |A count of the number of times that a prop id appears within the same source GIS feature classes| yes           | int           |
 
 ## allsites
 | column_name           | column_description   | is_nullable   | data_type     |
