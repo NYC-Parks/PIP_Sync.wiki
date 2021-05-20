@@ -148,10 +148,10 @@ column_name           | column_description   |is_nullable   | data_type     |
 | boro                 |Borough in which property is located| yes           | nvarchar(1)   |
 | district             |Legacy maintenance district| yes           | nvarchar(25)  |
 | ampsdistrict         |NYC Parks Maintenance district| yes           | nvarchar(25)  |
-| prop name             |Name of park property| yes           | nvarchar(128) |
-| site name             |Name of park property or portion of a property| yes           | nvarchar(100) |
-| prop location         |Description of park property location| yes           | nvarchar(128) |
-| site location         |Description of park property or portion of property location| yes           | nvarchar(128) |
+| prop name            |Name of park property| yes           | nvarchar(128) |
+| site name            |Name of park property or portion of a property| yes           | nvarchar(100) |
+| prop location        |Description of park property location| yes           | nvarchar(128) |
+| site location        |Description of park property or portion of property location| yes           | nvarchar(128) |
 | acres                |Acres of property| yes           | real          |
 | category             |Property rating category for Parks Inspection Program| yes           | nvarchar(128) |
 | sub-category         |Property sub-category for Parks Inspection Program| yes           | nvarchar(40)  |
@@ -169,20 +169,20 @@ column_name           | column_description   |is_nullable   | data_type     |
 | lastinspectedround   |Inspection round of most recent inspection| yes           | tinyint       |
 | lastinspectyear      |Inspection year of most recent inspection| yes           | int           |
 | sort                 |Field created for special project| yes           | int           |
-| safety index         |                      | yes           | smallint      |
+| safety index         |Number of inspectors assigned to inspection| yes           | smallint      |
 | map # (hagstrom)     |Map number for physical Hagstrom maps| yes           | smallint      |
 | map grid (hagstrom)  |Map grid number for physical Hagstrom maps| yes           | nvarchar(128) |
 | council district     |City Council district of property| yes           | nvarchar(50)  |
 | zipcode              |Zip Code in which the property is located| yes           | nvarchar(110) |
 | pipzipcode           |Zip Code in which the property is located| yes           | nvarchar(128) |
 | communityboard       |Community Board in which the property is located| yes           | nvarchar(50)  |
-| typecategory         |                      | yes           | nvarchar(100) |
-| jurisdiction         |                      | yes           | nvarchar(25)  |
+| typecategory         |Describes the type of the property according to the Planning and Development Division of the New York City Department of Parks and Recreation| yes           | nvarchar(100) |
+| jurisdiction         |Agency/Agencies with jurisdiction at property| yes           | nvarchar(25)  |
 | nysassembly          |New York State Assembly  district in which the property is located| yes           | nvarchar(50)  |
 | nyssenate            |New York State Senate  district in which the property is located| yes           | nvarchar(50)  |
 | uscongress           |United States Congressional district in which the property is located| yes           | nvarchar(50)  |
 | precinct             |New York City Police Department Precinct in which the property is located| yes           | int           |
-| comfortstation       |                      | yes           | smallint      |
+| comfortstation       |Comfort Station located at the property| yes           | smallint      |
 | cscount              |Count of Comfort Stations located at the property| yes           | int           |
 | pip_prop_id          |                      | yes           | nvarchar(15)  |
 | pipcreated           |                      | yes           | datetime      |
@@ -193,5 +193,5 @@ column_name           | column_description   |is_nullable   | data_type     |
 | gisboro              |Geographic Borough of property location| yes           | nvarchar(15)  |
 | gis site location    |Description of park property location| yes           | nvarchar(100) |
 | sourcefc             |The source GIS feature class of the record| no            | nvarchar(30)  |
-| gisobjid             |                      | yes           | int           |
-| shape                |                      | yes           | geometry      |
+| gisobjid             |The unique identifier assigned to a record in GIS when it is synced with AMPS| yes           | int           |
+| shape                |The geometry of the record (if applicable)| yes           | geometry      |
