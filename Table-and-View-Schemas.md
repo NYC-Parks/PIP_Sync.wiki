@@ -120,7 +120,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 | column_name           | column_description   | is_nullable   | data_type     |
 |:----------------------|:---------------------|:--------------|:--------------|
 | objectid             |                      | yes           | bigint        |
-| propnum              |Unique identification number for each park property                      | yes           | nvarchar(25)  |
+| propnum              |Unique identification number for each park property| yes           | nvarchar(25)  |
 | prop id              |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added| yes           | nvarchar(25)  |
 | boro                 |Borough in which property is located| yes           | nvarchar(1)   |
 | ampsdistrict         |NYC Parks Maintenance district| yes           | nvarchar(25)  |
@@ -143,11 +143,11 @@ column_name           | column_description   |is_nullable   | data_type     |
 | column_name           | column_description   | is_nullable   | data_type     |
 |:----------------------|:---------------------|:--------------|:--------------|
 | objectid             |                      | yes           | bigint        |
-| propnum              |                      | yes           | nvarchar(25)  |
-| prop id              |                      | no            | nvarchar(15)  |
-| boro                 |                      | yes           | nvarchar(1)   |
-| district             |                      | yes           | nvarchar(25)  |
-| ampsdistrict         |                      | yes           | nvarchar(25)  |
+| propnum              |Unique identification number for each park property | yes           | nvarchar(25)  |
+| prop id              |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added| no            | nvarchar(15)  |
+| boro                 |Borough in which property is located| yes           | nvarchar(1)   |
+| district             |Legacy maintenance district| yes           | nvarchar(25)  |
+| ampsdistrict         |NYC Parks Maintenance district| yes           | nvarchar(25)  |
 | prop name            |                      | yes           | nvarchar(128) |
 | site name            |                      | yes           | nvarchar(100) |
 | prop location        |                      | yes           | nvarchar(128) |
@@ -158,40 +158,40 @@ column_name           | column_description   |is_nullable   | data_type     |
 | comments             |                      | yes           | nvarchar(255) |
 | rated                |                      | yes           | bit           |
 | reason not rated     |                      | yes           | nvarchar(128) |
-| sub-properties rated |                      | yes           | smallint      |
-| sub-property         |                      | yes           | bit           |
+| sub-properties rated |Denotes whether a park property has ratable associated sub-properties| yes           | smallint      |
+| sub-property         |Denotes whether a park property is a portion/ sub-property of a larger property (i.e. "PropNum" is not equal to "Prop ID")| yes           | bit           |
 | site category        |                      | yes           | nvarchar(128) |
 | rating category      |                      | yes           | nvarchar(128) |
-| gsgroupproject       |                      | yes           | nvarchar(24)  |
-| lastinspection       |                      | yes           | int           |
-| lastinspectdate      |                      | yes           | smalldatetime |
-| lastinspectedseason  |                      | yes           | nvarchar(10)  |
-| lastinspectedround   |                      | yes           | tinyint       |
-| lastinspectyear      |                      | yes           | int           |
-| sort                 |                      | yes           | int           |
+| gsgroupproject       |Denotes whether a park property is a portion/ sub-property of a larger property (i.e. "PropNum" is not equal to "Prop ID")| yes           | nvarchar(24)  |
+| lastinspection       |"InspectionID" of most recent inspection| yes           | int           |
+| lastinspectdate      |Inspection date of most recent inspection| yes           | smalldatetime |
+| lastinspectedseason  |Inspection season of most recent inspection| yes           | nvarchar(10)  |
+| lastinspectedround   |Inspection round of most recent inspection| yes           | tinyint       |
+| lastinspectyear      |Inspection year of most recent inspection| yes           | int           |
+| sort                 |Field created for special project| yes           | int           |
 | safety index         |                      | yes           | smallint      |
-| map # (hagstrom)     |                      | yes           | smallint      |
-| map grid (hagstrom)  |                      | yes           | nvarchar(128) |
-| council district     |                      | yes           | nvarchar(50)  |
-| zipcode              |                      | yes           | nvarchar(110) |
-| pipzipcode           |                      | yes           | nvarchar(128) |
-| communityboard       |                      | yes           | nvarchar(50)  |
+| map # (hagstrom)     |Map number for physical Hagstrom maps| yes           | smallint      |
+| map grid (hagstrom)  |Map grid number for physical Hagstrom maps| yes           | nvarchar(128) |
+| council district     |City Council district of property| yes           | nvarchar(50)  |
+| zipcode              |Zip Code in which the property is located| yes           | nvarchar(110) |
+| pipzipcode           |Zip Code in which the property is located| yes           | nvarchar(128) |
+| communityboard       |Community Board in which the property is located| yes           | nvarchar(50)  |
 | typecategory         |                      | yes           | nvarchar(100) |
 | jurisdiction         |                      | yes           | nvarchar(25)  |
-| nysassembly          |                      | yes           | nvarchar(50)  |
-| nyssenate            |                      | yes           | nvarchar(50)  |
-| uscongress           |                      | yes           | nvarchar(50)  |
-| precinct             |                      | yes           | int           |
+| nysassembly          |New York State Assembly  district in which the property is located| yes           | nvarchar(50)  |
+| nyssenate            |New York State Senate  district in which the property is located| yes           | nvarchar(50)  |
+| uscongress           |United States Congressional district in which the property is located| yes           | nvarchar(50)  |
+| precinct             |New York City Police Department Precinct in which the property is located| yes           | int           |
 | comfortstation       |                      | yes           | smallint      |
-| cscount              |                      | yes           | int           |
+| cscount              |Count of Comfort Stations located at the property| yes           | int           |
 | pip_prop_id          |                      | yes           | nvarchar(15)  |
 | pipcreated           |                      | yes           | datetime      |
 | giscreated           |                      | yes           | datetime      |
 | gis_retired          |                      | yes           | nvarchar(5)   |
-| gisdistrict          |                      | yes           | nvarchar(25)  |
-| permitdistrict       |                      | yes           | nvarchar(25)  |
-| gisboro              |                      | yes           | nvarchar(15)  |
-| gis site location    |                      | yes           | nvarchar(100) |
-| sourcefc             |                      | no            | nvarchar(30)  |
+| gisdistrict          |Geographic Park Maintenance District of property location| yes           | nvarchar(25)  |
+| permitdistrict       |Property permitting district| yes           | nvarchar(25)  |
+| gisboro              |Geographic Borough of property location| yes           | nvarchar(15)  |
+| gis site location    |Description of park property location| yes           | nvarchar(100) |
+| sourcefc             |The source GIS feature class of the record| no            | nvarchar(30)  |
 | gisobjid             |                      | yes           | int           |
 | shape                |                      | yes           | geometry      |
