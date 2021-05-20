@@ -119,7 +119,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 ## vw_pip_sync
 | column_name           | column_description   | is_nullable   | data_type     |
 |:----------------------|:---------------------|:--------------|:--------------|
-| objectid             |                      | yes           | bigint        |
+| objectid             |A unique, system generated identifier that identifies a record| yes           | bigint        |
 | propnum              |Unique identification number for each park property| yes           | nvarchar(25)  |
 | prop id              |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added| yes           | nvarchar(25)  |
 | boro                 |Borough in which property is located| yes           | nvarchar(1)   |
@@ -142,7 +142,7 @@ column_name           | column_description   |is_nullable   | data_type     |
 ## allsites
 | column_name           | column_description   | is_nullable   | data_type     |
 |:----------------------|:---------------------|:--------------|:--------------|
-| objectid             |                      | yes           | bigint        |
+| objectid             |A unique, system generated identifier that identifies a record| yes           | bigint        |
 | propnum              |Unique identification number for each park property | yes           | nvarchar(25)  |
 | prop id              |Unique identification number for a property or portion of a property. In some cases – a standalone, smaller park for example – this number will be equivalent to the PropNum (see "All Sites" table). In other cases – a zone, playground or other site within a larger park – an additional designation of letters and/or numbers will be added| no            | nvarchar(15)  |
 | boro                 |Borough in which property is located| yes           | nvarchar(1)   |
