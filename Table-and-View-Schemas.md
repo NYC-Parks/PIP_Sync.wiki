@@ -148,20 +148,20 @@ column_name           | column_description   |is_nullable   | data_type     |
 | boro                 |Borough in which property is located| yes           | nvarchar(1)   |
 | district             |Legacy maintenance district| yes           | nvarchar(25)  |
 | ampsdistrict         |NYC Parks Maintenance district| yes           | nvarchar(25)  |
-| prop name            |                      | yes           | nvarchar(128) |
-| site name            |                      | yes           | nvarchar(100) |
-| prop location        |                      | yes           | nvarchar(128) |
-| site location        |                      | yes           | nvarchar(128) |
-| acres                |                      | yes           | real          |
-| category             |                      | yes           | nvarchar(128) |
-| sub-category         |                      | yes           | nvarchar(40)  |
-| comments             |                      | yes           | nvarchar(255) |
-| rated                |                      | yes           | bit           |
-| reason not rated     |                      | yes           | nvarchar(128) |
+| prop name             |Name of park property| yes           | nvarchar(128) |
+| site name             |Name of park property or portion of a property| yes           | nvarchar(100) |
+| prop location         |Description of park property location| yes           | nvarchar(128) |
+| site location         |Description of park property or portion of property location| yes           | nvarchar(128) |
+| acres                |Acres of property| yes           | real          |
+| category             |Property rating category for Parks Inspection Program| yes           | nvarchar(128) |
+| sub-category         |Property sub-category for Parks Inspection Program| yes           | nvarchar(40)  |
+| comments             |General notes associated with the property to assist park inspectors and analysts| yes           | nvarchar(255) |
+| rated                |Indicates whether a property is inspected by the Parks Inspection Program| yes           | bit           |
+| reason not rated     |Comment that adds context to the "All Sites" table Rated field| yes           | nvarchar(128) |
 | sub-properties rated |Denotes whether a park property has ratable associated sub-properties| yes           | smallint      |
 | sub-property         |Denotes whether a park property is a portion/ sub-property of a larger property (i.e. "PropNum" is not equal to "Prop ID")| yes           | bit           |
-| site category        |                      | yes           | nvarchar(128) |
-| rating category      |                      | yes           | nvarchar(128) |
+| site category         |For records with sourcefc = 'property', the type of the property based on on use according to the Planning and Development Division of the New York City Department of Parks and Recreation otherwise the value is assigned by OMP| yes           | nvarchar(128) |
+| rating category       |The ratings standard applied to site for the Parks Inspection Program (PIP)| yes           | nvarchar(128) |
 | gsgroupproject       |Denotes whether a park property is a portion/ sub-property of a larger property (i.e. "PropNum" is not equal to "Prop ID")| yes           | nvarchar(24)  |
 | lastinspection       |"InspectionID" of most recent inspection| yes           | int           |
 | lastinspectdate      |Inspection date of most recent inspection| yes           | smalldatetime |
