@@ -23,3 +23,21 @@
 10. Run the fn_get_pipboro.sql script to create the function for getting the PIP formatted Borough.
 
 11. Run the fn_get_pipdistrict.sql script to create the function for getting the PIP formatted District.
+
+### Create or alter the views
+12. Run the vw_pip_sync.sql to create the view **REQUIRED** for the process to work.
+- Please note that is a view that references data on the GISDATA server. If necessary, it could be moved to the ParksGIS Production server. If it were moved, the references to this view would need to be updated to include the linked server alias, database, schema and object name.
+
+13. Run the ALLSITES.sql to alter the **EXISTING** allsites view.
+
+### Create the stored procedures
+
+14. Run the usp_m_tbl_temp_ref_allsites.sql script to create the usp_m_tbl_temp_ref_allsites user-defined stored procedure. 
+
+15. Run the usp_m_tbl_ref_allsites.sql script to create the usp_m_tbl_ref_allsites user-defined stored procedure.
+
+16. Run the usp_m_tbl_ref_allsites_nosync.sql script to create the usp_m_tbl_ref_allsites_nosync user-defined stored procedure.
+
+17. Run the usp_m_tbl_pip_allsites.sql script to create the usp_m_tbl_pip_allsites user-defined stored procedure.
+
+### Create the triggers
