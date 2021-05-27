@@ -49,23 +49,26 @@
 20. Run the trg_fiud_tbl_pip_allsites.sql script to create the trg_fiud_tbl_pip_allsites user-defined for insert, update and delete trigger.
 
 ### Create the job
-21.
+21. Run the job_pipsync.sql script to create the job.
+>- Please note that the owner of the job and the scheduled time need to be updated by ITT.
 
 ### Run the job
-22.
+22. ITT should run the job, starting at step 1.
 
 ### Update the data in tbl_pip_allsites
-23.
+23. Run the insert_tbl_pip_allsites_structures.sql script to insert structures into the tbl_pip_allsites table.
+
+24. Run the update_tbl_pip_allsites.sql script to update the information for all of the records in tbl_pip_allsites.
 
 **If issues are encountered during the deployment of any script or the running of the job, spend some time understanding or fixing the issue and if necessary, go to rollback section.**
 
 ## OMP Smoke Test
-24. OMP should perform a smoke test of their application and ensure that it is working as intended.
+25. OMP should perform a smoke test of their application and ensure that it is working as intended.
 
 **If issues are encountered during the smoke test, spend some time understanding or fixing the issue and if necessary, go to rollback section.**
 
 ## Removal of existing jobs
-25. ITT must identify and remove any jobs, stored procedures, tables and views that are used in the PIP sync process that is being replaced.
+26. ITT must identify and remove any jobs, stored procedures, tables and views that are used in the PIP sync process that is being replaced.
 
 # Rollback
 1. In the event that any unresolvable issue is encountered during the deployment process, ITT should perform a rollback in which the backup of the accessnewpip database, created in the first step, should be restored to the OMP production database.
