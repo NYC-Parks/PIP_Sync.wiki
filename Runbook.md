@@ -46,3 +46,12 @@
 19. Run the trg_fu_tbl_ref_allsites.sql script to create the trg_fu_tbl_ref_allsites user-defined for update trigger.
 
 20. Run the trg_fiud_tbl_pip_allsites.sql script to create the trg_fiud_tbl_pip_allsites user-defined for insert, update and delete trigger.
+
+### Create the job
+21.
+
+### Run the job
+22.
+
+### Update the data in tbl_pip_allsites
+23.
