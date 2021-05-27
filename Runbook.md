@@ -2,8 +2,8 @@
 1. ITT to backup the accessnewpip database on the production OMP Server, including the jobs.
 
 2. ITT to create the following linked servers on the production OMP Server. Linked servers should be created using alias to prevent changes to code in the event that the server DNS names change.
-- Create a linked server to the production GIS server with the alias GISDATA.
-- Create a linked server to the production data warehouse server with the alias DATAPARKS.
+>- Create a linked server to the production GIS server with the alias GISDATA.
+>- Create a linked server to the production data warehouse server with the alias DATAPARKS.
 
 ## Deploying the changes to the production OMP server
 ### Create the tables
@@ -26,7 +26,7 @@
 
 ### Create or alter the views
 12. Run the vw_pip_sync.sql to create the view **REQUIRED** for the process to work.
-- Please note that is a view that references data on the GISDATA server. If necessary, it could be moved to the ParksGIS Production server. If it were moved, the references to this view would need to be updated to include the linked server alias, database, schema and object name.
+>- Please note that is a view that references data on the GISDATA server. If necessary, it could be moved to the ParksGIS Production server. If it were moved, the references to this view would need to be updated to include the linked server alias, database, schema and object name.
 
 13. Run the ALLSITES.sql to alter the **EXISTING** allsites view.
 
@@ -41,3 +41,8 @@
 17. Run the usp_m_tbl_pip_allsites.sql script to create the usp_m_tbl_pip_allsites user-defined stored procedure.
 
 ### Create the triggers
+18. Run the trg_fi_tbl_ref_allsites.sql script to create the trg_fi_tbl_ref_allsites user-defined for insert trigger.
+
+19. Run the trg_fu_tbl_ref_allsites.sql script to create the trg_fu_tbl_ref_allsites user-defined for update trigger.
+
+20. Run the trg_fiud_tbl_pip_allsites.sql script to create the trg_fiud_tbl_pip_allsites user-defined for insert, update and delete trigger.
