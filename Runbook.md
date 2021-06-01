@@ -18,7 +18,7 @@
 
 8. Run the tbl_pip_allsites.sql script to create the tbl_pip_allsites table.
 
-9. Run the tbl_pip_allsites_audit.sql script to create the tbl_pip_allsites table.
+9. Run the tbl_pip_allsites_audit.sql script to create the tbl_pip_allsites_audit table.
 
 ### Create the functions
 10. Run the fn_get_pipboro.sql script to create the function for getting the PIP formatted Borough.
