@@ -70,6 +70,9 @@
 ## Removal of existing jobs
 26. ITT must identify and remove any jobs, stored procedures, tables and views that are used in the PIP sync process that is being replaced.
 
+## Removal of unused database objects
+27.
+
 # Rollback
 1. In the event that any unresolvable issue is encountered during the deployment process, ITT should perform a rollback in which the backup of the accessnewpip database, created in the first step, should be restored to the OMP production database.
 
