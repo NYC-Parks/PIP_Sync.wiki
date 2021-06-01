@@ -50,7 +50,7 @@
 
 ### Create the job
 21. Run the job_pipsync.sql script to create the job.
->- Please note that the @owner parameter of the job and the attached scheduled time need to be updated by ITT.
+>- Please note that the @owner parameter of the job and the attached scheduled time need to be updated by ITT. Line 45 should also be commented out.
 
 ### Run the job
 22. ITT should run the job, starting at step 1.
