@@ -1,4 +1,4 @@
-**usp_m_temp_tbl_ref_allsites** - This stored procedure extracts data from the vw_pip_compatible_inspected_sites view and transfers it to the tbl_temp_ref_allsites table using a merge transaction. This procedure flags records duplicates and applies logic to handle duplicate records that take precedence over others.
+**usp_m_tbl_temp_ref_allsites** - This stored procedure extracts data from the vw_pip_sync view and transfers it to the tbl_temp_ref_allsites table using a merge transaction. This procedure flags records duplicates and applies logic to handle duplicate records that take precedence over others.
 
 **usp_m_tbl_ref_allsites** - This stored procedure extracts data from the tbl_temp_ref_allsites table and transfers it to the tbl_ref_allsites table using a merge transaction (absent a delete). Records must have a unique, non-null Prop id values to be included in this step.
 
