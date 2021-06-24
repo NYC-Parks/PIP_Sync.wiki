@@ -1,13 +1,16 @@
-**reminder note that deployment must happen on same day so tables populate correctly MEF
+_Italics signify deletions from original runbook_
+***Notes are marked in asterisks***
 
 
 # Deployment
 ## Preparing for changes
 1. ITT to backup the accessnewpip database on the production OMP Server, including the jobs.
 
-2. ITT to create the following linked servers on the production OMP Server. Linked servers should be created using alias to prevent changes to code in the event that the server DNS names change.
->- Create a linked server to the production GIS server with the alias GISDATA.
->- Create a linked server to the production data warehouse server with the alias DATAPARKS.
+2.__ITT to create the following linked servers on the production OMP Server. Linked servers should be created using alias to prevent changes to code in the event that the server DNS names change.__
+__>- Create a linked server to the production GIS server with the alias GISDATA.__
+__>- Create a linked server to the production data warehouse server with the alias DATAPARKS.__ 
+
+***No longer necessary as we are consuming [SystemDB].[dbo].[TBL_PIP_SYNC] instead of creating vw_pip_sync on 009, need to confirm that 009 is linked to SystemDB with ITT***
 
 ## Deploying the changes to the production OMP server
 ### Create the tables
@@ -24,19 +27,25 @@
 9. Run the tbl_pip_allsites_audit.sql script to create the tbl_pip_allsites_audit table.
 
 ### Create the functions
-10. Run the fn_get_pipboro.sql script to create the function for getting the PIP formatted Borough.
+__10. Run the fn_get_pipboro.sql script to create the function for getting the PIP formatted Borough.__
 
-11. Run the fn_get_pipdistrict.sql script to create the function for getting the PIP formatted District.
+__11. Run the fn_get_pipdistrict.sql script to create the function for getting the PIP formatted District.__
+
+***Peter wrote these functions out in [SystemDB].[dbo].[TBL_PIP_SYNC]. They do not need to be created as vw_pip_sync, the only place they appear, is no longer being used***
 
 ### Create or alter the views
-12. Run the vw_pip_sync.sql to create the view **REQUIRED** for the process to work.
->- Please note that is a view that references data on the GISDATA server. If necessary, it could be moved to the ParksGIS Production server. If it were moved, the references to this view would need to be updated to include the linked server alias, database, schema and object name.
+_12. Run the vw_pip_sync.sql to create the view **REQUIRED** for the process to work._
+_>- Please note that is a view that references data on the GISDATA server. If necessary, it could be moved to the ParksGIS Production server. If it were moved, the references to this view would need to be updated to include the linked server alias, database, schema and object name._
+
+***No longer necessary as Peter has already created [SystemDB].[dbo].[TBL_PIP_SYNC] that will replace vw_pip_sync***
 
 13. Run the ALLSITES.sql to alter the **EXISTING** allsites view.
 
 ### Create the stored procedures
 
 14. Run the usp_m_tbl_temp_ref_allsites.sql script to create the usp_m_tbl_temp_ref_allsites user-defined stored procedure. 
+
+*** This was the stored procedure that was adjusted to accommodate [SystemDB].[dbo].[TBL_PIP_SYNC]*** 
 
 15. Run the usp_m_tbl_ref_allsites.sql script to create the usp_m_tbl_ref_allsites user-defined stored procedure.
 
@@ -56,6 +65,8 @@
 >- Please note that the @owner parameter of the job and the attached scheduled time need to be updated by ITT. Line 45 should also be commented out.
 >- Ideally OMP can be sent an email to indicate if the job wasn't run successfully.
 
+*** This requires ITT to interact with the job file, I want to confirm the timing of this update relative to the time of the systemDB update (which maters for recency of data relative to [SystemDB].[dbo].[TBL_PIP_SYNC])***
+
 ### Run the job
 22. ITT should run the job, starting at step 1.
 
@@ -63,6 +74,8 @@
 23. Run the insert_tbl_pip_allsites_structures.sql script to insert structures into the tbl_pip_allsites table.
 
 24. Run the update_tbl_pip_allsites.sql script to update the information for all of the records in tbl_pip_allsites.
+
+***It is important that this step, and the entire runbook is done in one day. This step calls to the legacy (one day old) copy of allsites on DWH and is dependent on the "old" PIP Allsite values being there to grab. It's also important that DWH/data.parks in general isn't refreshed concurrently with deployment as that imperils the this last step.***
 
 **If issues are encountered during the deployment of any script or the running of the job, spend some time understanding or fixing the issue and if necessary, go to rollback section.**
 
@@ -73,6 +86,8 @@
 
 ## Removal of existing jobs
 26. ITT must identify and remove any jobs, stored procedures, tables and views that are used in the PIP sync process that is being replaced.
+
+***Need to cofirm with Peter and ITT how this information would be best archived to limit confusion***
 
 ## Removal of unused database objects
 27.
