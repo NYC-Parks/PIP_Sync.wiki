@@ -88,13 +88,11 @@ _>- Please note that is a view that references data on the GISDATA server. If ne
 
 **If issues are encountered during the smoke test, spend some time understanding or fixing the issue and if necessary, go to rollback section.**
 
-## Removal of existing jobs
+## Removal of existing jobs and database objects 
 26. ITT must identify and remove any jobs, stored procedures, tables and views that are used in the PIP sync process that is being replaced.
 
 !!! Need to confirm with Peter and ITT how this information would be best archived to limit confusion for the few who still may need to access Allsites via 009 !!!
 
-## Removal of unused database objects
-27.
 
 # Rollback
 1. In the event that any unresolvable issue is encountered during the deployment process, ITT should perform a rollback in which the backup of the accessnewpip database, created in the first step, should be restored to the OMP production database.
