@@ -1,3 +1,6 @@
+**reminder note that deployment must happen on same day so tables populate correctly MEF
+
+
 # Deployment
 ## Preparing for changes
 1. ITT to backup the accessnewpip database on the production OMP Server, including the jobs.
