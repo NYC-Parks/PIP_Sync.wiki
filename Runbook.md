@@ -12,7 +12,7 @@ _>- Create a linked server to the production GIS server with the alias GISDATA._
 _>- Create a linked server to the production data warehouse server with the alias DATAPARKS._
 
 
-!!! No longer necessary as we are consuming [SystemDB].[dbo].[TBL_PIP_SYNC] instead of creating vw_pip_sync on 009, need to confirm that 009 is linked to SystemDB with ITT !!!
+!!! No longer necessary as we are consuming [SystemDB].[dbo].[TBL_PIP_SYNC] instead of creating vw_pip_sync on 009, it appears that the link between 009 and data.parks is already established in PROD !!!
 
 ## Deploying the changes to the production OMP server
 ### Create the tables
@@ -34,7 +34,7 @@ _10. Run the fn_get_pipboro.sql script to create the function for getting the PI
 _11. Run the fn_get_pipdistrict.sql script to create the function for getting the PIP formatted District._
 
 
-!!! Peter wrote these functions out in [SystemDB].[dbo].[TBL_PIP_SYNC]. They do not need to be created as vw_pip_sync, the only place they appear, functions are no longer being used !!!
+!!! Peter wrote these functions out in [SystemDB].[dbo].[TBL_PIP_SYNC]. They do not need to be created as vw_pip_sync, the only place they appear, is no longer being used !!!
 
 ### Create or alter the views
 _12. Run the vw_pip_sync.sql to create the view **REQUIRED** for the process to work._
@@ -43,6 +43,10 @@ _>- Please note that is a view that references data on the GISDATA server. If ne
 !!! No longer necessary as Peter has already created [SystemDB].[dbo].[TBL_PIP_SYNC] that will replace vw_pip_sync !!!
 
 13. Run the ALLSITES.sql to alter the **EXISTING** allsites view.
+ 
+
+!!! Note that this will delete/overwrite Allsites in PROD. As such we should not be executing the runbook during Inspector production times !!! 
+
 
 ### Create the stored procedures
 
@@ -78,7 +82,7 @@ _>- Please note that is a view that references data on the GISDATA server. If ne
 
 24. Run the update_tbl_pip_allsites.sql script to update the information for all of the records in tbl_pip_allsites.
 
-!!! It is important that this step, and the entire Runbook, is completed in one day. This step calls to the legacy (one day old) copy of allsites on DWH and is dependent on the "old" PIP Allsite values being there to grab into tbl_pip_allsites for management. It's also important that DWH/data.parks in general isn't refreshed concurrently with deployment as that imperils the this last step. If it happens accidentally though we can reinstate the old allsites, refresh again and restart the runbook so we have a fail-safe (noted by Dan below, and in the rollback section) !!! 
+!!! Minor changes made here to specify data.parks sever correctly. It is important that these steps, and the entire Runbook, is completed in one day. This step calls to the legacy (one day old) copy of allsites on DWH and is dependent on the "old" PIP Allsites values being there to grab into tbl_pip_allsites for future management. It's also important that DWH/data.parks in general isn't refreshed concurrently with deployment as that imperils these last steps. If it happens accidentally though we can reinstate the old allsites, refresh again and restart the runbook so we have a fail-safe (noted by Dan below, and in the rollback section) OR repoint the last two queries to the backup copy of allsites for their joins !!! 
 
 
 **If issues are encountered during the deployment of any script or the running of the job, spend some time understanding or fixing the issue and if necessary, go to rollback section.**
@@ -91,7 +95,7 @@ _>- Please note that is a view that references data on the GISDATA server. If ne
 ## Removal of existing jobs and database objects 
 26. ITT must identify and remove any jobs, stored procedures, tables and views that are used in the PIP sync process that is being replaced.
 
-!!! Need to confirm with Peter and ITT how this information would be best archived to limit confusion for the few who still may need to access Allsites via 009 !!!
+!!! Need to confirm with Peter and ITT how this information would be best archived to limit confusion for the few who still may need to access Allsites via 009 and identify all the jobs in operation !!!
 
 
 # Rollback
