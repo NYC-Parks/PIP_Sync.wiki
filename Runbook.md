@@ -16,7 +16,7 @@ _>- Create a linked server to the production data warehouse server with the alia
 
 ## Deploying the changes to the production OMP server
 ### Create the tables
-4. Run the tbl_ref_temp_allsites.sql script to create the tbl_ref_temp_allsites table.
+4. Run the tbl_temp_ref_allsites.sql script to create the tbl_temp_ref_allsites table.
 
 5. Run the tbl_ref_allsites.sql script to create the tbl_ref_allsites table.
 
